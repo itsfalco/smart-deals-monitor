@@ -1,7 +1,182 @@
 {
-  "updated_at": "2026-12-29T11:43:46.772223+00:00",
+  "updated_at": "2026-12-29T11:58:03.138374+00:00",
   "source": "Blog 200%",
   "campaigns": [
+    {
+      "id": "687002f752d4ed",
+      "store": "ALDI",
+      "title": "Antevisão Folheto ALDI Bazar - 6 a 10 janeiro: Home Creation, Ferrex, Ambiano e Casalux",
+      "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
+      "valid_from": "2027-01-06",
+      "valid_until": "2027-01-10",
+      "region": "Não especificado",
+      "offers": [
+        {
+          "product": "Nas ferramentas, destaca-se o conjunto de brocas e pontas Ferrex de 204 peças por",
+          "price": 19.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Almofada decorativa Home Creation",
+          "price": 6.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Manta poncho Home Creation",
+          "price": 9.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Conjunto de brocas e pontas Ferrex - 204 peças",
+          "price": 19.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Aquecedor cerâmico design Ambiano",
+          "price": 14.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Sortido de lâmpadas LED Casalux: desde",
+          "price": 1.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Conjunto de 3 lâmpadas de filamento LED Casalux",
+          "price": 2.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Tubos LED Casalux",
+          "price": 3.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
+          "verified_by_retailer": false
+        }
+      ],
+      "source": "Blog 200%",
+      "verification": "Fonte independente; confirmar na loja"
+    },
+    {
+      "id": "ea83b44a6aa69a",
+      "store": "Lidl",
+      "title": "Antevisão Folheto LIDL Bazar Oportunidades Promoções de 2 a 7 de janeiro: Esmara e PARKSIDE",
+      "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-oportunidades-promocoes-de-2-a-7-de-janeiro-esmara-e-parkside-319443",
+      "valid_from": "2027-01-02",
+      "valid_until": "2027-01-07",
+      "region": "Não especificado",
+      "offers": [
+        {
+          "product": "Projetor LED PARKSIDE",
+          "price": 7.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-oportunidades-promocoes-de-2-a-7-de-janeiro-esmara-e-parkside-319443",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Conjunto de lonas de proteção 1 × 10 m",
+          "price": 6.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-oportunidades-promocoes-de-2-a-7-de-janeiro-esmara-e-parkside-319443",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Pincéis planos - 5 peças",
+          "price": 2.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-oportunidades-promocoes-de-2-a-7-de-janeiro-esmara-e-parkside-319443",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Conjunto de x-atos - 33 peças",
+          "price": 2.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-oportunidades-promocoes-de-2-a-7-de-janeiro-esmara-e-parkside-319443",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Conjunto de transporte de móveis - 14 peças",
+          "price": 7.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-oportunidades-promocoes-de-2-a-7-de-janeiro-esmara-e-parkside-319443",
+          "verified_by_retailer": false
+        }
+      ],
+      "source": "Blog 200%",
+      "verification": "Fonte independente; confirmar na loja"
+    },
+    {
+      "id": "916df6694ab507",
+      "store": "Lidl",
+      "title": "Antevisão Folheto LIDL Bazar - 26 a 31 dezembro: Passagem de Ano, vestuário e ferramentas",
+      "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-26-a-31-dezembro-passagem-de-ano-vestuario-e-ferramentas-319332",
+      "valid_from": "2026-12-26",
+      "valid_until": "2026-12-31",
+      "region": "Não especificado",
+      "offers": [
+        {
+          "product": "Microfone para Karaoke sem Fios SilverCrest",
+          "price": 16.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-26-a-31-dezembro-passagem-de-ano-vestuario-e-ferramentas-319332",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Acessórios Passagem de Ano Livarno",
+          "price": 0.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-26-a-31-dezembro-passagem-de-ano-vestuario-e-ferramentas-319332",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Acessórios Passagem de Ano Livarno",
+          "price": 1.48,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-26-a-31-dezembro-passagem-de-ano-vestuario-e-ferramentas-319332",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Artigos Luminosos para Festas: até -13%",
+          "price": 1.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-26-a-31-dezembro-passagem-de-ano-vestuario-e-ferramentas-319332",
+          "verified_by_retailer": false
+        }
+      ],
+      "source": "Blog 200%",
+      "verification": "Fonte independente; confirmar na loja"
+    },
     {
       "id": "6ba6375e846ccc",
       "store": "Pingo Doce",
@@ -12,7 +187,7 @@
       "region": "Açores",
       "offers": [
         {
-          "product": "🍊 Laranja nacional",
+          "product": "Laranja nacional",
           "price": 1.39,
           "currency": "EUR",
           "price_type": "reported_highlight",
@@ -20,7 +195,7 @@
           "verified_by_retailer": false
         },
         {
-          "product": "🐖 Lombo de porco fresco",
+          "product": "Lombo de porco fresco",
           "price": 6.89,
           "currency": "EUR",
           "price_type": "reported_highlight",
@@ -28,7 +203,7 @@
           "verified_by_retailer": false
         },
         {
-          "product": "🦐 Camarão congelado",
+          "product": "Camarão congelado",
           "price": 7.68,
           "currency": "EUR",
           "price_type": "reported_highlight",
@@ -36,7 +211,7 @@
           "verified_by_retailer": false
         },
         {
-          "product": "🐙 Polvo limpo Brasmar",
+          "product": "Polvo limpo Brasmar",
           "price": 11.99,
           "currency": "EUR",
           "price_type": "reported_highlight",
@@ -57,7 +232,7 @@
       "region": "Açores",
       "offers": [
         {
-          "product": "🛏️ Manta Polar Oliverun",
+          "product": "Manta Polar Oliverun",
           "price": 2.89,
           "currency": "EUR",
           "price_type": "reported_highlight",
@@ -65,7 +240,7 @@
           "verified_by_retailer": false
         },
         {
-          "product": "🧇 Máquina de Waffles Hoffen",
+          "product": "Máquina de Waffles Hoffen",
           "price": 14.99,
           "currency": "EUR",
           "price_type": "reported_highlight",
@@ -73,7 +248,7 @@
           "verified_by_retailer": false
         },
         {
-          "product": "🍫 Fonte de chocolate Jocca",
+          "product": "Fonte de chocolate Jocca",
           "price": 19.99,
           "currency": "EUR",
           "price_type": "reported_highlight",
@@ -81,7 +256,7 @@
           "verified_by_retailer": false
         },
         {
-          "product": "🍴 Faqueiro dourado Smukee - 16 peças",
+          "product": "Faqueiro dourado Smukee - 16 peças",
           "price": 14.99,
           "currency": "EUR",
           "price_type": "reported_highlight",
@@ -89,11 +264,170 @@
           "verified_by_retailer": false
         },
         {
-          "product": "💻 Tablet educativo Elefun",
+          "product": "Tablet educativo Elefun",
           "price": 12.99,
           "currency": "EUR",
           "price_type": "reported_highlight",
           "source_url": "https://blog200porcento.com/antevisao-folheto-pingo-doce-bazar-acores-de-22-de-dezembro-a-6-de-janeiro-mantas-brinquedos-e-artigos-para-a-passagem-de-ano-319364",
+          "verified_by_retailer": false
+        }
+      ],
+      "source": "Blog 200%",
+      "verification": "Fonte independente; confirmar na loja"
+    },
+    {
+      "id": "72069d3901c2d7",
+      "store": "Lidl",
+      "title": "Folheto LIDL Parkside de 21 a 31 de dezembro: antevisão das ofertas de ferramentas, jardim e roupa de trabalho",
+      "source_url": "https://blog200porcento.com/folheto-lidl-parkside-de-21-a-31-de-dezembro-antevisao-das-ofertas-de-ferramentas-jardim-e-roupa-de-trabalho-319328",
+      "valid_from": "2026-12-21",
+      "valid_until": "2026-12-31",
+      "region": "Não especificado",
+      "offers": [
+        {
+          "product": "Jardineiras de Trabalho Forradas Parkside",
+          "price": 17.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/folheto-lidl-parkside-de-21-a-31-de-dezembro-antevisao-das-ofertas-de-ferramentas-jardim-e-roupa-de-trabalho-319328",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Calças de Trabalho Forradas Parkside",
+          "price": 15.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/folheto-lidl-parkside-de-21-a-31-de-dezembro-antevisao-das-ofertas-de-ferramentas-jardim-e-roupa-de-trabalho-319328",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Camisola Térmica com Fecho Parkside",
+          "price": 9.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/folheto-lidl-parkside-de-21-a-31-de-dezembro-antevisao-das-ofertas-de-ferramentas-jardim-e-roupa-de-trabalho-319328",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Camisola Térmica Parkside",
+          "price": 5.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/folheto-lidl-parkside-de-21-a-31-de-dezembro-antevisao-das-ofertas-de-ferramentas-jardim-e-roupa-de-trabalho-319328",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Boxers Caterpillar - 3 unid.",
+          "price": 9.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/folheto-lidl-parkside-de-21-a-31-de-dezembro-antevisao-das-ofertas-de-ferramentas-jardim-e-roupa-de-trabalho-319328",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Meias de Trabalho Caterpillar - 2 pares",
+          "price": 5.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/folheto-lidl-parkside-de-21-a-31-de-dezembro-antevisao-das-ofertas-de-ferramentas-jardim-e-roupa-de-trabalho-319328",
+          "verified_by_retailer": false
+        }
+      ],
+      "source": "Blog 200%",
+      "verification": "Fonte independente; confirmar na loja"
+    },
+    {
+      "id": "4bdd33f76066e6",
+      "store": "Lidl",
+      "title": "Antevisão Folheto LIDL Bazar: Máquina de Café, Torradeira SilverCrest de 21 a 31 de dezembro",
+      "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-maquina-de-cafe-torradeira-silvercrest-de-21-a-31-de-dezembro-319313",
+      "valid_from": "2026-12-21",
+      "valid_until": "2026-12-31",
+      "region": "Não especificado",
+      "offers": [
+        {
+          "product": "Máquina de Café Expresso SilverCrest - 1100 W",
+          "price": 58.49,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-maquina-de-cafe-torradeira-silvercrest-de-21-a-31-de-dezembro-319313",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Torradeira em Aço Inoxidável - regulador de seis níveis",
+          "price": 22.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-maquina-de-cafe-torradeira-silvercrest-de-21-a-31-de-dezembro-319313",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Conjunto de Copos Térmicos SilverCrest",
+          "price": 6.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-maquina-de-cafe-torradeira-silvercrest-de-21-a-31-de-dezembro-319313",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Frascos com Tampa Hermética - 2 unid.: a partir de",
+          "price": 7.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-maquina-de-cafe-torradeira-silvercrest-de-21-a-31-de-dezembro-319313",
+          "verified_by_retailer": false
+        }
+      ],
+      "source": "Blog 200%",
+      "verification": "Fonte independente; confirmar na loja"
+    },
+    {
+      "id": "27bfb19229cb94",
+      "store": "Lidl",
+      "title": "Antevisão Folheto LIDL Bazar (Edição Digital) - 21 a 31 dezembro: presentes de Natal SilverCrest e mais surpresas",
+      "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-edicao-digital-21-a-31-dezembro-presentes-de-natal-silvercrest-e-mais-surpresas-319327",
+      "valid_from": "2026-12-21",
+      "valid_until": "2026-12-31",
+      "region": "Não especificado",
+      "offers": [
+        {
+          "product": "Micro-ondas Branco SilverCrest - 700 W",
+          "price": 39.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-edicao-digital-21-a-31-dezembro-presentes-de-natal-silvercrest-e-mais-surpresas-319327",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Conjunto de Varinha Mágica SilverCrest - 600 W",
+          "price": 17.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-edicao-digital-21-a-31-dezembro-presentes-de-natal-silvercrest-e-mais-surpresas-319327",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Grelhador Elétrico SilverCrest - 2000 W com placas amovíveis",
+          "price": 44.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-edicao-digital-21-a-31-dezembro-presentes-de-natal-silvercrest-e-mais-surpresas-319327",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Grelhador Raclette SilverCrest com pedra quente",
+          "price": 29.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-edicao-digital-21-a-31-dezembro-presentes-de-natal-silvercrest-e-mais-surpresas-319327",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Rechaud SilverCrest com 4 cubas",
+          "price": 29.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-edicao-digital-21-a-31-dezembro-presentes-de-natal-silvercrest-e-mais-surpresas-319327",
           "verified_by_retailer": false
         }
       ],
@@ -110,7 +444,7 @@
       "region": "Não especificado",
       "offers": [
         {
-          "product": "💆‍♀️ Creme Revitalift Laser L'Oréal FPS25 50 ml",
+          "product": "Creme Revitalift Laser L'Oréal FPS25 50 ml",
           "price": 19.49,
           "currency": "EUR",
           "price_type": "reported_highlight",
@@ -118,7 +452,7 @@
           "verified_by_retailer": false
         },
         {
-          "product": "💄 Bálsamo Labial Gluta-Hya Vaseline 10 ml",
+          "product": "Bálsamo Labial Gluta-Hya Vaseline 10 ml",
           "price": 7.49,
           "currency": "EUR",
           "price_type": "reported_highlight",
@@ -274,6 +608,30 @@
       "valid_from": "2026-12-18",
       "valid_until": "2027-01-04",
       "region": "Continente Bom Dia",
+      "offers": [],
+      "source": "Blog 200%",
+      "verification": "Fonte independente; confirmar na loja"
+    },
+    {
+      "id": "1e94c1dfed9cb3",
+      "store": "Continente",
+      "title": "Antevisão Folheto CONTINENTE Beleza Passagem de Ano Promoções de 8 a 31 dezembro",
+      "source_url": "https://blog200porcento.com/antevisao-folheto-continente-beleza-passagem-de-ano-promocoes-de-8-a-31-dezembro-319161",
+      "valid_from": "2026-12-08",
+      "valid_until": "2026-12-31",
+      "region": "Não especificado",
+      "offers": [],
+      "source": "Blog 200%",
+      "verification": "Fonte independente; confirmar na loja"
+    },
+    {
+      "id": "13275c33f18083",
+      "store": "Continente",
+      "title": "Antevisão Folheto CONTINENTE Beleza Fim de Ano Promoções de 8 a 31 dezembro - Edição Digital",
+      "source_url": "https://blog200porcento.com/antevisao-folheto-continente-beleza-fim-de-ano-promocoes-de-8-a-31-dezembro-edicao-digital-319175",
+      "valid_from": "2026-12-08",
+      "valid_until": "2026-12-31",
+      "region": "Não especificado",
       "offers": [],
       "source": "Blog 200%",
       "verification": "Fonte independente; confirmar na loja"
