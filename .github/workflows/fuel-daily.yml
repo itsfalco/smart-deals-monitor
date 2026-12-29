@@ -1,0 +1,40 @@
+name: DGEG Fuel Sync
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '35 7 * * *'
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+jobs:
+  fuel:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install requests
+      - name: Fetch DGEG fuel prices
+        shell: bash
+        run: |
+          ROOT=$(find . -name 'combustivel.html' -type f -print -quit)
+          test -n "$ROOT"
+          SITE=$(dirname "$ROOT")
+          python fuel_collector.py --output "$SITE/data/fuel.json"
+          echo "SITE=$SITE" >> "$GITHUB_ENV"
+      - name: Commit fuel snapshot
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add "$SITE/data/fuel.json"
+          if ! git diff --cached --quiet; then
+            git commit -m 'Update DGEG fuel snapshot'
+            git push
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: ${{ env.SITE }}
+      - uses: actions/deploy-pages@v4
+          fi
