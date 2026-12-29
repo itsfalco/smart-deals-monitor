@@ -1,5 +1,341 @@
-<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Smart Deals | Oportunidades da semana</title><style>
-:root{font:15px system-ui,Segoe UI,sans-serif;color:#16243b;background:#f3f6fb}*{box-sizing:border-box}body{margin:0}header{background:#12213e;color:white;padding:20px max(18px,calc((100vw - 1260px)/2))}header .row{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}h1{font-size:clamp(27px,4vw,42px);margin:0}header p{color:#bed0e7;margin:8px 0}h2{margin:0 0 14px;font-size:20px}main{max-width:1300px;margin:auto;padding:24px 18px;display:grid;grid-template-columns:minmax(0,1fr) 295px;gap:22px}section,aside{min-width:0}.tools{display:flex;flex-wrap:wrap;gap:9px;margin:20px 0}.tools input,.tools select,header input{padding:12px;border:1px solid #d2dbe9;border-radius:11px;background:white;color:#172b4d;font:inherit}.tools input{flex:1;min-width:190px}.tools select{min-width:155px}.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:14px}.card,.panel{background:white;border:1px solid #e0e7f1;border-radius:17px;box-shadow:0 4px 15px #14233e08}.card{padding:18px;display:flex;flex-direction:column;gap:10px}.store{font-weight:800;color:#2654a9;font-size:13px}.price{font-size:28px;font-weight:850;color:#0e7655}.tag{font-size:12px;color:#8c6213;background:#fff4da;border-radius:20px;padding:5px 9px;display:inline-block;align-self:flex-start}.card h3{font-size:17px;margin:0;line-height:1.3}.small{font-size:12px;color:#60718a}.card a,.flyer a{color:#2154c2;font-weight:700;text-decoration:none}.card a{margin-top:auto}.panel{padding:17px}.flyer{padding:13px 0;border-bottom:1px solid #edf1f7}.flyer:last-child{border:0}.flyer b{display:block;margin:5px 0;font-size:13px}.flyer a{font-size:12px}.empty{padding:28px;background:white;border-radius:16px;color:#62738c}.pill{display:inline-block;border-radius:20px;background:#e4f4ec;color:#166a4d;padding:6px 10px;font-size:12px;font-weight:750}.metrics{display:flex;gap:12px;flex-wrap:wrap;margin-top:15px}.metric{background:#ffffff17;padding:11px 15px;border-radius:12px}.metric strong{font-size:23px;display:block}.note{background:#fff7e5;border:1px solid #f2dfa6;padding:13px;border-radius:12px;font-size:12px;color:#71581f;margin-top:18px}.assistant{margin-top:24px}.assistant input{width:75%;padding:12px;border:1px solid #cdd7e6;border-radius:10px}.assistant button{padding:12px;border:0;background:#2053c4;color:white;border-radius:10px;cursor:pointer}.assistant #reply{white-space:pre-wrap;line-height:1.5;color:#40516b;font-size:13px;margin-top:12px}aside h2{display:flex;justify-content:space-between}#stamp{color:#bacbe0;font-size:12px}button{font:inherit}details summary{cursor:pointer}@media(max-width:800px){main{display:flex;flex-direction:column}aside{order:2}.cards{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}}@media(max-width:480px){.cards{grid-template-columns:1fr}.assistant input{width:100%;margin-bottom:8px}.tools select{flex:1}}
-</style></head><body><header><div class="row"><div><div style="font-weight:850;color:#8de6c4">✦ SMART DEALS MONITOR</div><h1>Oportunidades da semana</h1><p>Produtos primeiro. Folhetos à mão quando precisares.</p></div><label>📍 Localidade <input id="place" placeholder="Comporta"></label></div><div class="metrics"><div class="metric"><strong id="count">0</strong>Produtos destacados</div><div class="metric"><strong id="stores">0</strong>Supermercados</div><div class="metric"><strong id="flyercount">0</strong>Folhetos</div></div><p id="stamp">A carregar...</p></header><main><section><h2>🔥 Oportunidades em vigor e próximas</h2><div class="tools"><input id="search" placeholder="Pesquisar café, azeite, leite..." aria-label="Pesquisar produto"><select id="store"><option value="">Todos os supermercados</option><option>Continente</option><option>Lidl</option><option>ALDI</option><option>Pingo Doce</option></select><select id="period"><option value="all">Atuais e próximas</option><option value="current">Em vigor</option><option value="upcoming">Em breve</option></select></div><div id="cards" class="cards"></div><div class="note">Os preços apresentados são destaques reportados pelo Blog 200%, fonte independente. Não são descontos comprovados nem garantia de disponibilidade. Confirma embalagem, loja, datas e condições no folheto.</div><div class="panel assistant"><h2>💬 Assistente de ofertas</h2><p class="small">Pesquisa apenas os produtos carregados. Não utiliza IA externa.</p><input id="question" placeholder="Há café em destaque?"><button id="ask">Pesquisar</button><div id="reply">Pergunta por um produto.</div></div></section><aside><div class="panel"><h2>📚 Folhetos <span class="small">Fonte</span></h2><p class="small">Campanhas da semana e próximas. Abre a publicação para consultar o folheto completo.</p><div id="flyers"></div></div></aside></main><script>
-const $=x=>document.getElementById(x);const KEY='smartdeals-weekly-snapshot';let data={campaigns:[]};$('place').value=localStorage.getItem('smartdeals-place')||'';$('place').addEventListener('input',()=>{localStorage.setItem('smartdeals-place',$('place').value);render()});function esc(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}function now(){const d=new Date();return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-')}function state(c){return now()<c.valid_from?'upcoming':now()>c.valid_until?'expired':'current'}function geo(c){const l=$('place').value.toLowerCase();if(c.region==='Madeira'&&!l.includes('madeira'))return false;if(c.region==='Açores'&&!l.includes('açores')&&!l.includes('acores'))return false;return true}function campaigns(){const st=$('store').value,p=$('period').value;return (data.campaigns||[]).filter(c=>geo(c)&&(!st||c.store===st)&&(p==='all'?state(c)!=='expired':state(c)===p))}function products(){const q=$('search').value.toLowerCase();const out=[];for(const c of campaigns())for(const o of c.offers||[]){if(!q||(o.product+' '+c.store).toLowerCase().includes(q))out.push({...o,store:c.store,valid_from:c.valid_from,valid_until:c.valid_until,region:c.region,source_url:c.source_url,campaign:c.title})}return out.sort((a,b)=>a.store.localeCompare(b.store)||a.product.localeCompare(b.product))}function render(){const list=products(),camps=campaigns();$('count').textContent=list.length;$('stores').textContent=new Set(list.map(o=>o.store)).size;$('flyercount').textContent=camps.length;const cards=$('cards');cards.replaceChildren();if(!list.length)cards.innerHTML='<div class="empty">Ainda não há produtos destacados para estes filtros. Experimenta ‘Atuais e próximas’.</div>';for(const o of list){const el=document.createElement('article');el.className='card';el.innerHTML=`<span class="store">${esc(o.store)}</span><span class="tag">${now()<o.valid_from?'📅 Em breve':'🔵 Preço em destaque'} · não verificado</span><h3>${esc(o.product)}</h3><div class="price">${Number(o.price).toLocaleString('pt-PT',{style:'currency',currency:'EUR'})}</div><div class="small">Até ${esc(o.valid_until)} · ${esc(o.region)}</div><a href="${esc(o.source_url)}" target="_blank" rel="noopener noreferrer">Consultar fonte ↗</a>`;cards.append(el)}const flyers=$('flyers');flyers.replaceChildren();for(const c of camps){const el=document.createElement('div');el.className='flyer';el.innerHTML=`<span class="store">${esc(c.store)}</span><b>${esc(c.title)}</b><div class="small">${esc(c.valid_from)} a ${esc(c.valid_until)} · ${esc(c.region)}</div><a href="${esc(c.source_url)}" target="_blank" rel="noopener noreferrer">Ver folheto ↗</a>`;flyers.append(el)}if(!camps.length)flyers.innerHTML='<p class="small">Sem folhetos disponíveis.</p>'}function ask(){const q=$('question').value.trim().toLowerCase();if(!q){$('reply').textContent='Escreve um produto.';return}const words=q.replace(/[?!.,]/g,'').split(/\s+/).filter(w=>w.length>3&&!['destaque','promoções','existe','algum','alguma'].includes(w));const hits=products().filter(o=>words.some(w=>o.product.toLowerCase().includes(w)));$('reply').textContent=hits.length?hits.slice(0,6).map(o=>`${o.product}: ${Number(o.price).toFixed(2)} € · ${o.store} · até ${o.valid_until}`).join('\n'):'Não encontrei esse produto nos destaques recolhidos. Pode existir no folheto completo.'}for(const id of ['search','store','period'])$(id).addEventListener('input',render);$('ask').onclick=ask;$('question').addEventListener('keydown',e=>{if(e.key==='Enter')ask()});async function load(){try{const r=await fetch('./data/weekly.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);data=await r.json();if(!Array.isArray(data.campaigns))throw Error('Formato inválido');localStorage.setItem(KEY,JSON.stringify(data));$('stamp').textContent=data.updated_at?'Dados: '+new Date(data.updated_at).toLocaleString('pt-PT'):'Ainda sem sincronização'}catch(e){try{data=JSON.parse(localStorage.getItem(KEY)||'{"campaigns":[]}');$('stamp').textContent='Dados locais guardados · offline'}catch{data={campaigns:[]};$('stamp').textContent='Sem dados disponíveis'}}render()}load();
-</script></body></html>
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<title>Smart Deals | Oportunidades da semana</title>
+
+<style>
+:root {
+  font: 15px system-ui, Segoe UI, sans-serif;
+  color: #16243b;
+  background: #f3f6fb;
+}
+
+* { box-sizing: border-box; }
+
+body { margin: 0; }
+
+header {
+  background: #12213e;
+  color: white;
+  padding: 20px max(18px, calc((100vw - 1260px)/2));
+}
+
+header .row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+h1 {
+  font-size: clamp(27px, 4vw, 42px);
+  margin: 0;
+}
+
+header p {
+  color: #bed0e7;
+  margin: 8px 0;
+}
+
+h2 {
+  margin: 0 0 14px;
+  font-size: 20px;
+}
+
+/* Navegação */
+
+.main-nav {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 18px;
+}
+
+.main-nav a {
+  padding: 11px 18px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 700;
+  transition: background .2s;
+}
+
+.nav-active {
+  background: #8de6c4;
+  color: #12213e;
+}
+
+.nav-secondary {
+  background: #ffffff20;
+  color: white;
+}
+
+.nav-secondary:hover {
+  background: #ffffff35;
+}
+
+/* Layout */
+
+main {
+  max-width: 1300px;
+  margin: auto;
+  padding: 24px 18px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 295px;
+  gap: 22px;
+}
+
+section, aside {
+  min-width: 0;
+}
+
+.tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin: 20px 0;
+}
+
+.tools input,
+.tools select,
+header input {
+  padding: 12px;
+  border: 1px solid #d2dbe9;
+  border-radius: 11px;
+  background: white;
+  color: #172b4d;
+  font: inherit;
+}
+
+.tools input {
+  flex: 1;
+  min-width: 190px;
+}
+
+.tools select {
+  min-width: 155px;
+}
+
+/* Produtos */
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(235px, 1fr));
+  gap: 14px;
+}
+
+.card, .panel {
+  background: white;
+  border: 1px solid #e0e7f1;
+  border-radius: 17px;
+  box-shadow: 0 4px 15px #14233e08;
+}
+
+.card {
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.store {
+  font-weight: 800;
+  color: #2654a9;
+  font-size: 13px;
+}
+
+.price {
+  font-size: 28px;
+  font-weight: 850;
+  color: #0e7655;
+}
+
+.tag {
+  font-size: 12px;
+  color: #8c6213;
+  background: #fff4da;
+  border-radius: 20px;
+  padding: 5px 9px;
+  display: inline-block;
+  align-self: flex-start;
+}
+
+.card h3 {
+  font-size: 17px;
+  margin: 0;
+  line-height: 1.3;
+}
+
+.small {
+  font-size: 12px;
+  color: #60718a;
+}
+
+.card a,
+.flyer a {
+  color: #2154c2;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.card a {
+  margin-top: auto;
+}
+
+/* Folhetos */
+
+.panel {
+  padding: 17px;
+}
+
+.flyer {
+  padding: 13px 0;
+  border-bottom: 1px solid #edf1f7;
+}
+
+.flyer:last-child {
+  border: 0;
+}
+
+.flyer b {
+  display: block;
+  margin: 5px 0;
+  font-size: 13px;
+}
+
+.flyer a {
+  font-size: 12px;
+}
+
+/* Informação */
+
+.empty {
+  padding: 28px;
+  background: white;
+  border-radius: 16px;
+  color: #62738c;
+}
+
+.metrics {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 15px;
+}
+
+.metric {
+  background: #ffffff17;
+  padding: 11px 15px;
+  border-radius: 12px;
+}
+
+.metric strong {
+  font-size: 23px;
+  display: block;
+}
+
+.note {
+  background: #fff7e5;
+  border: 1px solid #f2dfa6;
+  padding: 13px;
+  border-radius: 12px;
+  font-size: 12px;
+  color: #71581f;
+  margin-top: 18px;
+}
+
+/* Assistente */
+
+.assistant {
+  margin-top: 24px;
+}
+
+.assistant input {
+  width: 75%;
+  padding: 12px;
+  border: 1px solid #cdd7e6;
+  border-radius: 10px;
+}
+
+.assistant button {
+  padding: 12px;
+  border: 0;
+  background: #2053c4;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.assistant #reply {
+  white-space: pre-wrap;
+  line-height: 1.5;
+  color: #40516b;
+  font-size: 13px;
+  margin-top: 12px;
+}
+
+aside h2 {
+  display: flex;
+  justify-content: space-between;
+}
+
+#stamp {
+  color: #bacbe0;
+  font-size: 12px;
+}
+
+button {
+  font: inherit;
+}
+
+/* Telemóvel */
+
+@media(max-width:800px) {
+  main {
+    display: flex;
+    flex-direction: column;
+  }
+
+  aside {
+    order: 2;
+  }
+
+  .cards {
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  }
+}
+
+@media(max-width:480px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .assistant input {
+    width: 100%;
+    margin-bottom: 8px;
+  }
+
+  .tools select {
+    flex: 1;
+  }
+
+  .main-nav a {
+    flex: 1;
+    text-align: center;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+  <div class="row">
+
+    <div>
+
+      <div style="font-weight
