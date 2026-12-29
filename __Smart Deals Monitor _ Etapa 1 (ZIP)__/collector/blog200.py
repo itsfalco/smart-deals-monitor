@@ -60,6 +60,8 @@ def highlights(root,url):
   prices=list(EURO.finditer(text))
   if len(prices)!=1:continue
   match=prices[0];label=text[:match.start()].strip(' :;•–-\t')
+  label=re.sub(r'^[^\wÀ-ÿ]+','',label).strip()
+  label=re.sub(r'(?i)^destaques?\s*:?\s*','',label).strip()
   if not 4<=len(label)<=115:continue
   if re.search(r'(?i)^(desconto|poupança|até|desde|preço|valor|folheto|promoções|campanha|válido)',label):continue
   if re.search(r'(?i)\b(\d+%|cartão|cupão)\b',text):continue
@@ -71,34 +73,56 @@ def highlights(root,url):
  return out[:35]
 
 def extract(soup,url,today):
- h=soup.find('h1')
+ h=soup.find('h1') or soup.find('h2') or soup.find('h3')
  if not h:return None
  title=h.get_text(' ',strip=True);brand=store(title)
  if not brand:return None
  body=soup.find('article') or soup.find('main') or soup
  lead=' '.join(p.get_text(' ',strip=True) for p in body.select('p')[:6])
  start,end=period(title+' '+lead,today.year)
+ if not end:
+  m=re.search(r'(\d{1,2})\s*(?:a|até|[-–])\s*(\d{1,2})\s+(?:de\s+)?([a-zç]+)(?:\s+de\s+(20\d{2}))?',title.casefold())
+  if m and m.group(3) in MONTHS:
+   try:
+    a,b,month,year=m.groups();year=int(year or today.year+(MONTHS[month]<today.month));start=date(year,MONTHS[month],int(a)).isoformat();end=date(year,MONTHS[month],int(b)).isoformat()
+   except ValueError:pass
  if not end or end<today.isoformat():return None
  offers=highlights(body,url)
  return {'id':hashlib.sha256(url.encode()).hexdigest()[:14],'store':brand,'title':title[:180],'source_url':url,'valid_from':start,'valid_until':end,'region':region(title),'offers':offers,'source':'Blog 200%','verification':'Fonte independente; confirmar na loja'}
 
 def collect(max_posts=80,delay=.4):
- today=datetime.now(timezone.utc).date();s=requests.Session();urls=[];errors=[]
+ today=datetime.now(timezone.utc).date();s=requests.Session();urls=[];errors=[];previews={}
  # Broad discovery plus targeted supermarket categories; deduplicate before fetching.
  listing=[ROOT,'https://blog200porcento.com/tag/folhetos+da+semana']+[ROOT+'tag/'+t for t in ['continente','lidl','aldi','pingo+doce']]
  for u in listing:
   try:
-   for link in links(get(s,u)):
+   soup=get(s,u)
+   for link in links(soup):
     if link not in urls:urls.append(link)
+   for article in soup.select('article'):
+    a=article.select_one('h2 a[href],h3 a[href],h1 a[href]')
+    if not a:continue
+    link=urljoin(ROOT,a.get('href','')).split('#')[0]
+    if not safe(link):continue
+    extracted=extract(article,link,today)
+    if extracted and extracted['offers']:
+     old=previews.get(link)
+     if not old or len(extracted['offers'])>len(old['offers']):previews[link]=extracted
   except Exception as e:errors.append({'url':u,'error':str(e)[:160]})
   time.sleep(delay)
  campaigns=[];seen=set()
  for u in urls[:max_posts]:
   try:
    c=extract(get(s,u),u,today)
+   if c and u in previews:
+    known={(o['product'].casefold(),o['price']) for o in c['offers']}
+    c['offers'] += [o for o in previews[u]['offers'] if (o['product'].casefold(),o['price']) not in known]
+   if not c:c=previews.get(u)
    if c and c['id'] not in seen:campaigns.append(c);seen.add(c['id'])
   except Exception as e:errors.append({'url':u,'error':str(e)[:160]})
   time.sleep(delay)
+ for u,c in previews.items():
+  if c['id'] not in seen:campaigns.append(c);seen.add(c['id'])
  campaigns.sort(key=lambda c:(bool(c['offers']),c['valid_from']),reverse=True)
  return {'updated_at':datetime.now(timezone.utc).isoformat(),'source':'Blog 200%','campaigns':campaigns,'checked_posts':min(len(urls),max_posts),'errors':errors}
 
