@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T12:20:03.438114+00:00",
+  "updated_at": "2026-12-29T12:34:47.013948+00:00",
   "source": "https://precoscombustiveis.dgeg.gov.pt/api/PrecoComb/PesquisarPostos",
   "stations": [
     {
@@ -267,18 +267,6 @@
       "valor": 1.854
     },
     {
-      "Id": 93458,
-      "Nome": "OZ ENERGIA -   ERMIDAS DO SADO",
-      "Municipio": "Santiago do Cacém",
-      "Combustivel": "Gasolina simples 95",
-      "Marca": "OZ Energia",
-      "Morada": "EN 121 - Junto NO da Z.I.L.",
-      "DataAtualizacao": "2026-12-29 12:05",
-      "Latitude": 38.00872,
-      "Longitude": -8.406139,
-      "valor": 1.874
-    },
-    {
       "Id": 93457,
       "Nome": "OZ ENERGIA-ALVALADE DO SADO",
       "Municipio": "Santiago do Cacém",
@@ -288,6 +276,18 @@
       "DataAtualizacao": "2026-12-29 12:05",
       "Latitude": 37.93674,
       "Longitude": -8.388021,
+      "valor": 1.874
+    },
+    {
+      "Id": 93458,
+      "Nome": "OZ ENERGIA -   ERMIDAS DO SADO",
+      "Municipio": "Santiago do Cacém",
+      "Combustivel": "Gasolina simples 95",
+      "Marca": "OZ Energia",
+      "Morada": "EN 121 - Junto NO da Z.I.L.",
+      "DataAtualizacao": "2026-12-29 12:05",
+      "Latitude": 38.00872,
+      "Longitude": -8.406139,
       "valor": 1.874
     },
     {
@@ -363,18 +363,6 @@
       "valor": 1.889
     },
     {
-      "Id": 66797,
-      "Nome": "ES SETUBAL-FERRY - Gespost - Gestão e Administração de Postos de Abastecimento Unipessoal LDA",
-      "Municipio": "Setúbal",
-      "Combustivel": "Gasolina simples 95",
-      "Marca": "REPSOL",
-      "Morada": "Av. Luisa Todi - Junto Ao Ferry",
-      "DataAtualizacao": "2026-12-29 08:10",
-      "Latitude": 38.522488,
-      "Longitude": -8.886183,
-      "valor": 1.889
-    },
-    {
       "Id": 66782,
       "Nome": "E.S. BREJOS AZEITAO B",
       "Municipio": "Setúbal",
@@ -384,6 +372,18 @@
       "DataAtualizacao": "2026-12-29 08:10",
       "Latitude": 38.530658,
       "Longitude": -9.020781,
+      "valor": 1.889
+    },
+    {
+      "Id": 66797,
+      "Nome": "ES SETUBAL-FERRY - Gespost - Gestão e Administração de Postos de Abastecimento Unipessoal LDA",
+      "Municipio": "Setúbal",
+      "Combustivel": "Gasolina simples 95",
+      "Marca": "REPSOL",
+      "Morada": "Av. Luisa Todi - Junto Ao Ferry",
+      "DataAtualizacao": "2026-12-29 08:10",
+      "Latitude": 38.522488,
+      "Longitude": -8.886183,
       "valor": 1.889
     },
     {
@@ -615,18 +615,6 @@
       "valor": 1.899
     },
     {
-      "Id": 93208,
-      "Nome": "ALVES BANDEIRA Vale da Rosa",
-      "Municipio": "Setúbal",
-      "Combustivel": "Gasolina simples 95",
-      "Marca": "ALVES BANDEIRA",
-      "Morada": "Quinta Vale de Rosas, E.M. 536",
-      "DataAtualizacao": "2026-12-28 10:30",
-      "Latitude": 38.539013,
-      "Longitude": -8.831266,
-      "valor": 1.899
-    },
-    {
       "Id": 93207,
       "Nome": "ALVES BANDEIRA Mitrena (Setúbal)",
       "Municipio": "Setúbal",
@@ -636,6 +624,18 @@
       "DataAtualizacao": "2026-12-28 10:30",
       "Latitude": 38.49543,
       "Longitude": -8.827963,
+      "valor": 1.899
+    },
+    {
+      "Id": 93208,
+      "Nome": "ALVES BANDEIRA Vale da Rosa",
+      "Municipio": "Setúbal",
+      "Combustivel": "Gasolina simples 95",
+      "Marca": "ALVES BANDEIRA",
+      "Morada": "Quinta Vale de Rosas, E.M. 536",
+      "DataAtualizacao": "2026-12-28 10:30",
+      "Latitude": 38.539013,
+      "Longitude": -8.831266,
       "valor": 1.899
     },
     {
@@ -807,18 +807,6 @@
       "valor": 1.919
     },
     {
-      "Id": 68181,
-      "Nome": "BP - Grelhal- Setúbal - EN10  SUL/NORTE",
-      "Municipio": "Setúbal",
-      "Combustivel": "Gasolina simples 95",
-      "Marca": "BP",
-      "Morada": "Estrada Nacional 10",
-      "DataAtualizacao": "2026-12-28 00:05",
-      "Latitude": 38.53187,
-      "Longitude": -8.9163,
-      "valor": 1.919
-    },
-    {
       "Id": 68168,
       "Nome": "BP Bento Jesus Caraça",
       "Municipio": "Setúbal",
@@ -828,6 +816,18 @@
       "DataAtualizacao": "2026-12-28 00:05",
       "Latitude": 38.52572,
       "Longitude": -8.87005,
+      "valor": 1.919
+    },
+    {
+      "Id": 68181,
+      "Nome": "BP - Grelhal- Setúbal - EN10  SUL/NORTE",
+      "Municipio": "Setúbal",
+      "Combustivel": "Gasolina simples 95",
+      "Marca": "BP",
+      "Morada": "Estrada Nacional 10",
+      "DataAtualizacao": "2026-12-28 00:05",
+      "Latitude": 38.53187,
+      "Longitude": -8.9163,
       "valor": 1.919
     },
     {
@@ -939,18 +939,6 @@
       "valor": 1.929
     },
     {
-      "Id": 93457,
-      "Nome": "OZ ENERGIA-ALVALADE DO SADO",
-      "Municipio": "Santiago do Cacém",
-      "Combustivel": "Gasóleo simples",
-      "Marca": "OZ Energia",
-      "Morada": "E.N.261, KM 78.30 - ZONA INDUSTRIAL LIGEIRA - ALVALADE DO SADO",
-      "DataAtualizacao": "2026-12-29 12:05",
-      "Latitude": 37.93674,
-      "Longitude": -8.388021,
-      "valor": 1.929
-    },
-    {
       "Id": 93458,
       "Nome": "OZ ENERGIA -   ERMIDAS DO SADO",
       "Municipio": "Santiago do Cacém",
@@ -960,6 +948,18 @@
       "DataAtualizacao": "2026-12-29 12:05",
       "Latitude": 38.00872,
       "Longitude": -8.406139,
+      "valor": 1.929
+    },
+    {
+      "Id": 93457,
+      "Nome": "OZ ENERGIA-ALVALADE DO SADO",
+      "Municipio": "Santiago do Cacém",
+      "Combustivel": "Gasóleo simples",
+      "Marca": "OZ Energia",
+      "Morada": "E.N.261, KM 78.30 - ZONA INDUSTRIAL LIGEIRA - ALVALADE DO SADO",
+      "DataAtualizacao": "2026-12-29 12:05",
+      "Latitude": 37.93674,
+      "Longitude": -8.388021,
       "valor": 1.929
     },
     {
@@ -1095,18 +1095,6 @@
       "valor": 1.939
     },
     {
-      "Id": 93280,
-      "Nome": "GALP Carvalhal - Av. 18 de Dezembro",
-      "Municipio": "Grândola",
-      "Combustivel": "Gasolina simples 95",
-      "Marca": "GALP",
-      "Morada": "Av. 18 de dezembro ",
-      "DataAtualizacao": "2026-12-28 19:40",
-      "Latitude": 38.30784,
-      "Longitude": -8.743643,
-      "valor": 1.939
-    },
-    {
       "Id": 93279,
       "Nome": "GALP Carvalhal - Grândola",
       "Municipio": "Grândola",
@@ -1116,6 +1104,18 @@
       "DataAtualizacao": "2026-12-28 19:40",
       "Latitude": 38.309927,
       "Longitude": -8.742829,
+      "valor": 1.939
+    },
+    {
+      "Id": 93280,
+      "Nome": "GALP Carvalhal - Av. 18 de Dezembro",
+      "Municipio": "Grândola",
+      "Combustivel": "Gasolina simples 95",
+      "Marca": "GALP",
+      "Morada": "Av. 18 de dezembro ",
+      "DataAtualizacao": "2026-12-28 19:40",
+      "Latitude": 38.30784,
+      "Longitude": -8.743643,
       "valor": 1.939
     },
     {
@@ -1131,18 +1131,6 @@
       "valor": 1.949
     },
     {
-      "Id": 93434,
-      "Nome": "BP Faro - EN 125 (Norte)",
-      "Municipio": "Faro",
-      "Combustivel": "Gasolina simples 95",
-      "Marca": "BP",
-      "Morada": "E. N. 125 - Pontes de Marchil",
-      "DataAtualizacao": "2026-12-28 00:00",
-      "Latitude": 37.03025,
-      "Longitude": -7.947455,
-      "valor": 1.949
-    },
-    {
       "Id": 93433,
       "Nome": "BP Faro - EN 125 (Sul)",
       "Municipio": "Faro",
@@ -1152,6 +1140,18 @@
       "DataAtualizacao": "2026-12-28 00:00",
       "Latitude": 37.029915,
       "Longitude": -7.947817,
+      "valor": 1.949
+    },
+    {
+      "Id": 93434,
+      "Nome": "BP Faro - EN 125 (Norte)",
+      "Municipio": "Faro",
+      "Combustivel": "Gasolina simples 95",
+      "Marca": "BP",
+      "Morada": "E. N. 125 - Pontes de Marchil",
+      "DataAtualizacao": "2026-12-28 00:00",
+      "Latitude": 37.03025,
+      "Longitude": -7.947455,
       "valor": 1.949
     },
     {
@@ -1659,18 +1659,6 @@
       "valor": 2.014
     },
     {
-      "Id": 68175,
-      "Nome": "BP - Grelhal - Setúbal - EN 10 (Norte/Sul)",
-      "Municipio": "Setúbal",
-      "Combustivel": "Gasóleo simples",
-      "Marca": "BP",
-      "Morada": "BP - Grelhal - Setúbal - EN 10 (Norte/Sul)",
-      "DataAtualizacao": "2026-12-28 00:05",
-      "Latitude": 38.53162,
-      "Longitude": -8.9162,
-      "valor": 2.014
-    },
-    {
       "Id": 68168,
       "Nome": "BP Bento Jesus Caraça",
       "Municipio": "Setúbal",
@@ -1680,6 +1668,18 @@
       "DataAtualizacao": "2026-12-28 00:05",
       "Latitude": 38.52572,
       "Longitude": -8.87005,
+      "valor": 2.014
+    },
+    {
+      "Id": 68175,
+      "Nome": "BP - Grelhal - Setúbal - EN 10 (Norte/Sul)",
+      "Municipio": "Setúbal",
+      "Combustivel": "Gasóleo simples",
+      "Marca": "BP",
+      "Morada": "BP - Grelhal - Setúbal - EN 10 (Norte/Sul)",
+      "DataAtualizacao": "2026-12-28 00:05",
+      "Latitude": 38.53162,
+      "Longitude": -8.9162,
       "valor": 2.014
     },
     {
@@ -1971,18 +1971,6 @@
       "valor": 2.034
     },
     {
-      "Id": 66787,
-      "Nome": "E.S. CANAL CAVEIRA A",
-      "Municipio": "Grândola",
-      "Combustivel": "Gasóleo simples",
-      "Marca": "REPSOL",
-      "Morada": "EN 259 Km 12,4",
-      "DataAtualizacao": "2026-12-28 15:25",
-      "Latitude": 38.121458333,
-      "Longitude": -8.446916667,
-      "valor": 2.034
-    },
-    {
       "Id": 66788,
       "Nome": "E.S. CANAL CAVEIRA B",
       "Municipio": "Grândola",
@@ -1992,6 +1980,18 @@
       "DataAtualizacao": "2026-12-28 15:25",
       "Latitude": 38.121711111,
       "Longitude": -8.4453,
+      "valor": 2.034
+    },
+    {
+      "Id": 66787,
+      "Nome": "E.S. CANAL CAVEIRA A",
+      "Municipio": "Grândola",
+      "Combustivel": "Gasóleo simples",
+      "Marca": "REPSOL",
+      "Morada": "EN 259 Km 12,4",
+      "DataAtualizacao": "2026-12-28 15:25",
+      "Latitude": 38.121458333,
+      "Longitude": -8.446916667,
       "valor": 2.034
     },
     {
