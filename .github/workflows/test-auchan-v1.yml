@@ -1,0 +1,33 @@
+name: Test Auchan Collector V1
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test-auchan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install Playwright and Chromium
+        run: |
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: Find adapter
+        shell: bash
+        run: |
+          SCRIPT=$(find . -name 'auchan_collector_v1.py' -type f -print -quit)
+          test -n "$SCRIPT" || { echo 'Adapter missing'; exit 1; }
+          echo "ADAPTER=$SCRIPT" >> "$GITHUB_ENV"
+      - name: Inspect Auchan products
+        run: python "$ADAPTER" --limit 10
+      - name: Upload diagnostic report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: auchan-v1-diagnostics
+          path: diagnostics/auchan-v1-candidates.json
+          if-no-files-found: warn
