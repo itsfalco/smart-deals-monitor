@@ -11,7 +11,7 @@ from urllib.parse import urlparse
 from playwright.sync_api import sync_playwright
 
 SOURCES = {
- 'Continente': {'home':'https://folhetos.continente.pt/','host':'folhetos.continente.pt','hint':r'/20\d\d/\d\d/'},
+ 'Continente': {'home':'https://www.continente.pt/folhetos/','host':'www.continente.pt','hint':r'/20\d\d/\d\d/'},
  'Lidl': {'home':'https://www.lidl.pt/c/folhetos/s10020672','host':'www.lidl.pt','hint':r'/l/pt/folhetos/'},
  'ALDI': {'home':'https://www.aldi.pt/folheto/esta-semana.html','host':'www.aldi.pt','hint':r'folheto|oferta|promo'},
  'Pingo Doce': {'home':'https://www.pingodoce.pt/folhetos/','host':'www.pingodoce.pt','hint':r'folhet|promocoes|promoções'},
