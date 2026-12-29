@@ -1,0 +1,36 @@
+name: Test Lidl Collector
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test-lidl:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Find Lidl adapter
+        shell: bash
+        run: |
+          SCRIPT=$(find . -name 'lidl_adapter.py' -type f -print -quit)
+
+          if [ -z "$SCRIPT" ]; then
+            echo "ERRO: Adaptador Lidl nao encontrado"
+            exit 1
+          fi
+
+          echo "LIDL_SCRIPT=$SCRIPT" >> "$GITHUB_ENV"
+
+      - name: Test Lidl extraction
+        run: |
+          python "$LIDL_SCRIPT" --max-products 10
