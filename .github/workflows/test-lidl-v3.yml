@@ -1,0 +1,58 @@
+name: Test Lidl Collector V3
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test-lidl-v3:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Playwright
+        run: |
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+
+      - name: Find adapters
+        shell: bash
+        run: |
+          V2=$(find . -name 'lidl_adapter_v2.py' -type f -print -quit)
+          V3=$(find . -name 'lidl_adapter_v3.py' -type f -print -quit)
+
+          if [ -z "$V2" ] || [ -z "$V3" ]; then
+            echo "ERRO: Adaptadores V2 ou V3 nao encontrados"
+            exit 1
+          fi
+
+          echo "V2_SCRIPT=$V2" >> "$GITHUB_ENV"
+          echo "V3_SCRIPT=$V3" >> "$GITHUB_ENV"
+
+      - name: Collect Lidl product pages
+        run: |
+          python "$V2_SCRIPT" --max-products 10
+
+      - name: Extract structured offers
+        run: |
+          python "$V3_SCRIPT" \
+            --report diagnostics/lidl-v2-report.json \
+            --output diagnostics/lidl-v3-candidates.json
+
+      - name: Upload diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: lidl-v3-diagnostics
+          path: diagnostics/
+          if-no-files-found: warn
