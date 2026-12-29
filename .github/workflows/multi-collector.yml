@@ -1,0 +1,34 @@
+name: Smart Deals Multi-Collector - Validation
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 6 * * *'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Find project root
+        shell: bash
+        run: |
+          SCRIPT=$(find . -path '*/collector/run.py' -type f -print -quit)
+          test -n "$SCRIPT" || { echo 'collector/run.py not found'; exit 1; }
+          echo "PROJECT_ROOT=$(dirname "$(dirname "$SCRIPT")")" >> "$GITHUB_ENV"
+      - name: Validate offers
+        shell: bash
+        run: |
+          cd "$PROJECT_ROOT"
+          python collector/run.py --output diagnostics/offers-preview.json
+      - name: Upload reports (no site mutation)
+        uses: actions/upload-artifact@v4
+        with:
+          name: multi-collector-diagnostics
+          path: |
+            **/diagnostics/coverage.json
+            **/diagnostics/offers-preview.json
+          if-no-files-found: error
