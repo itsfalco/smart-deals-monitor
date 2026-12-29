@@ -56,7 +56,7 @@ jobs:
         shell: bash
         run: |
           python "$SCRIPT" \
-            --max-posts 36 \
+            --max-posts 100 \
             --output "$PROJECT_ROOT/site/data/weekly.json"
 
       - name: Commit updated data
