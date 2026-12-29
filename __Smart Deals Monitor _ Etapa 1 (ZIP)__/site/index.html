@@ -338,4 +338,440 @@ button {
 
     <div>
 
-      <div style="font-weight
+      <div style="font-weight:850;color:#8de6c4">
+        ✦ SMART DEALS MONITOR
+      </div>
+
+      <h1>Oportunidades da semana</h1>
+
+      <p>Produtos primeiro. Folhetos à mão quando precisares.</p>
+
+      <!-- NAVEGAÇÃO PRINCIPAL -->
+
+      <nav class="main-nav">
+
+        <a href="./index.html" class="nav-active" aria-current="page">
+          🛒 Oportunidades
+        </a>
+
+        <a href="./combustivel.html" class="nav-secondary">
+          ⛽ Combustíveis
+        </a>
+
+      </nav>
+
+    </div>
+
+    <label>
+      📍 Localidade
+      <input id="place" placeholder="Comporta">
+    </label>
+
+  </div>
+
+  <div class="metrics">
+
+    <div class="metric">
+      <strong id="count">0</strong>
+      Produtos destacados
+    </div>
+
+    <div class="metric">
+      <strong id="stores">0</strong>
+      Supermercados
+    </div>
+
+    <div class="metric">
+      <strong id="flyercount">0</strong>
+      Folhetos
+    </div>
+
+  </div>
+
+  <p id="stamp">A carregar...</p>
+
+</header>
+
+<main>
+
+<section>
+
+  <h2>🔥 Oportunidades em vigor e próximas</h2>
+
+  <div class="tools">
+
+    <input
+      id="search"
+      placeholder="Pesquisar café, azeite, leite..."
+      aria-label="Pesquisar produto"
+    >
+
+    <select id="store">
+      <option value="">Todos os supermercados</option>
+      <option>Continente</option>
+      <option>Lidl</option>
+      <option>ALDI</option>
+      <option>Pingo Doce</option>
+    </select>
+
+    <select id="period">
+      <option value="all">Atuais e próximas</option>
+      <option value="current">Em vigor</option>
+      <option value="upcoming">Em breve</option>
+    </select>
+
+  </div>
+
+  <div id="cards" class="cards"></div>
+
+  <div class="note">
+    Os preços apresentados são destaques reportados pelo Blog 200%,
+    fonte independente. Não são descontos comprovados nem garantia
+    de disponibilidade. Confirma embalagem, loja, datas e condições
+    no folheto.
+  </div>
+
+  <div class="panel assistant">
+
+    <h2>💬 Assistente de ofertas</h2>
+
+    <p class="small">
+      Pesquisa apenas os produtos carregados. Não utiliza IA externa.
+    </p>
+
+    <input id="question" placeholder="Há café em destaque?">
+
+    <button id="ask">Pesquisar</button>
+
+    <div id="reply">Pergunta por um produto.</div>
+
+  </div>
+
+</section>
+
+<aside>
+
+  <div class="panel">
+
+    <h2>
+      📚 Folhetos
+      <span class="small">Fonte</span>
+    </h2>
+
+    <p class="small">
+      Campanhas da semana e próximas.
+      Abre a publicação para consultar o folheto completo.
+    </p>
+
+    <div id="flyers"></div>
+
+  </div>
+
+</aside>
+
+</main>
+
+<script>
+
+const $ = x => document.getElementById(x);
+
+const KEY = 'smartdeals-weekly-snapshot';
+
+let data = { campaigns: [] };
+
+$('place').value =
+  localStorage.getItem('smartdeals-place') || '';
+
+$('place').addEventListener('input', () => {
+  localStorage.setItem('smartdeals-place', $('place').value);
+  render();
+});
+
+function esc(v) {
+  return String(v ?? '').replace(/[&<>"']/g, c => ({
+    '&': '&amp;',
+    '<': '&lt;',
+    '>': '&gt;',
+    '"': '&quot;',
+    "'": '&#39;'
+  }[c]));
+}
+
+function now() {
+  const d = new Date();
+
+  return [
+    d.getFullYear(),
+    String(d.getMonth() + 1).padStart(2, '0'),
+    String(d.getDate()).padStart(2, '0')
+  ].join('-');
+}
+
+function state(c) {
+  return now() < c.valid_from
+    ? 'upcoming'
+    : now() > c.valid_until
+      ? 'expired'
+      : 'current';
+}
+
+function geo(c) {
+  const l = $('place').value.toLowerCase();
+
+  if (c.region === 'Madeira' && !l.includes('madeira'))
+    return false;
+
+  if (
+    c.region === 'Açores' &&
+    !l.includes('açores') &&
+    !l.includes('acores')
+  )
+    return false;
+
+  return true;
+}
+
+function campaigns() {
+  const st = $('store').value;
+  const p = $('period').value;
+
+  return (data.campaigns || []).filter(c =>
+    geo(c) &&
+    (!st || c.store === st) &&
+    (
+      p === 'all'
+        ? state(c) !== 'expired'
+        : state(c) === p
+    )
+  );
+}
+
+function products() {
+  const q = $('search').value.toLowerCase();
+  const out = [];
+
+  for (const c of campaigns()) {
+    for (const o of c.offers || []) {
+
+      if (
+        !q ||
+        (o.product + ' ' + c.store).toLowerCase().includes(q)
+      ) {
+        out.push({
+          ...o,
+          store: c.store,
+          valid_from: c.valid_from,
+          valid_until: c.valid_until,
+          region: c.region,
+          source_url: c.source_url,
+          campaign: c.title
+        });
+      }
+
+    }
+  }
+
+  return out.sort((a, b) =>
+    a.store.localeCompare(b.store) ||
+    a.product.localeCompare(b.product)
+  );
+}
+
+function render() {
+
+  const list = products();
+  const camps = campaigns();
+
+  $('count').textContent = list.length;
+
+  $('stores').textContent =
+    new Set(list.map(o => o.store)).size;
+
+  $('flyercount').textContent = camps.length;
+
+  const cards = $('cards');
+  cards.replaceChildren();
+
+  if (!list.length) {
+    cards.innerHTML =
+      '<div class="empty">Ainda não há produtos destacados para estes filtros. Experimenta “Atuais e próximas”.</div>';
+  }
+
+  for (const o of list) {
+
+    const el = document.createElement('article');
+    el.className = 'card';
+
+    const status =
+      now() < o.valid_from
+        ? '📅 Em breve'
+        : '🔵 Preço em destaque';
+
+    el.innerHTML = `
+      <span class="store">${esc(o.store)}</span>
+
+      <span class="tag">
+        ${status} · não verificado
+      </span>
+
+      <h3>${esc(o.product)}</h3>
+
+      <div class="price">
+        ${Number(o.price).toLocaleString('pt-PT', {
+          style: 'currency',
+          currency: 'EUR'
+        })}
+      </div>
+
+      <div class="small">
+        Até ${esc(o.valid_until)} · ${esc(o.region)}
+      </div>
+
+      <a
+        href="${esc(o.source_url)}"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Consultar fonte ↗
+      </a>
+    `;
+
+    cards.append(el);
+  }
+
+  const flyers = $('flyers');
+  flyers.replaceChildren();
+
+  for (const c of camps) {
+
+    const el = document.createElement('div');
+    el.className = 'flyer';
+
+    el.innerHTML = `
+      <span class="store">${esc(c.store)}</span>
+
+      <b>${esc(c.title)}</b>
+
+      <div class="small">
+        ${esc(c.valid_from)} a ${esc(c.valid_until)}
+        · ${esc(c.region)}
+      </div>
+
+      <a
+        href="${esc(c.source_url)}"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Ver folheto ↗
+      </a>
+    `;
+
+    flyers.append(el);
+  }
+
+  if (!camps.length) {
+    flyers.innerHTML =
+      '<p class="small">Sem folhetos disponíveis.</p>';
+  }
+}
+
+function ask() {
+
+  const q = $('question').value.trim().toLowerCase();
+
+  if (!q) {
+    $('reply').textContent = 'Escreve um produto.';
+    return;
+  }
+
+  const words = q
+    .replace(/[?!.,]/g, '')
+    .split(/\s+/)
+    .filter(w =>
+      w.length > 3 &&
+      ![
+        'destaque',
+        'promoções',
+        'existe',
+        'algum',
+        'alguma'
+      ].includes(w)
+    );
+
+  const hits = products().filter(o =>
+    words.some(w =>
+      o.product.toLowerCase().includes(w)
+    )
+  );
+
+  $('reply').textContent = hits.length
+    ? hits.slice(0, 6).map(o =>
+        `${o.product}: ${Number(o.price).toFixed(2)} € · ${o.store} · até ${o.valid_until}`
+      ).join('\n')
+    : 'Não encontrei esse produto nos destaques recolhidos. Pode existir no folheto completo.';
+}
+
+for (const id of ['search', 'store', 'period']) {
+  $(id).addEventListener('input', render);
+}
+
+$('ask').onclick = ask;
+
+$('question').addEventListener('keydown', e => {
+  if (e.key === 'Enter') ask();
+});
+
+async function load() {
+
+  try {
+
+    const r = await fetch(
+      './data/weekly.json?t=' + Date.now(),
+      { cache: 'no-store' }
+    );
+
+    if (!r.ok)
+      throw Error('HTTP ' + r.status);
+
+    data = await r.json();
+
+    if (!Array.isArray(data.campaigns))
+      throw Error('Formato inválido');
+
+    localStorage.setItem(KEY, JSON.stringify(data));
+
+    $('stamp').textContent = data.updated_at
+      ? 'Dados: ' +
+        new Date(data.updated_at).toLocaleString('pt-PT')
+      : 'Ainda sem sincronização';
+
+  } catch (e) {
+
+    try {
+
+      data = JSON.parse(
+        localStorage.getItem(KEY) ||
+        '{"campaigns":[]}'
+      );
+
+      $('stamp').textContent =
+        'Dados locais guardados · offline';
+
+    } catch {
+
+      data = { campaigns: [] };
+
+      $('stamp').textContent =
+        'Sem dados disponíveis';
+    }
+  }
+
+  render();
+}
+
+load();
+
+</script>
+
+</body>
+</html>
