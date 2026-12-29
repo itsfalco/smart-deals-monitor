@@ -25,7 +25,17 @@ jobs:
       - name: Install dependencies
         run: python -m pip install requests beautifulsoup4
       - name: Collect current campaign summaries
-        run: python collector/blog200.py --max-posts 36 --output site/data/weekly.json
+        shell: bash
+        run: |
+          SCRIPT=$(find . -name 'blog200.py' -type f -print -quit)
+
+          if [ -z "$SCRIPT" ]; then
+            echo "ERRO: blog200.py não encontrado"
+            exit 1
+          fi
+
+          echo "Coletor encontrado: $SCRIPT"
+          python "$SCRIPT" --max-posts 36 --output site/data/weekly.json
       - name: Commit only updated data
         run: |
           git config user.name 'github-actions[bot]'
