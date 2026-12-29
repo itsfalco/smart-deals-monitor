@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T11:23:59.849168+00:00",
+  "updated_at": "2026-12-29T11:43:46.772223+00:00",
   "source": "Blog 200%",
   "campaigns": [
     {
@@ -12,7 +12,7 @@
       "region": "Açores",
       "offers": [
         {
-          "product": "Laranja nacional",
+          "product": "🍊 Laranja nacional",
           "price": 1.39,
           "currency": "EUR",
           "price_type": "reported_highlight",
@@ -20,7 +20,7 @@
           "verified_by_retailer": false
         },
         {
-          "product": "Lombo de porco fresco",
+          "product": "🐖 Lombo de porco fresco",
           "price": 6.89,
           "currency": "EUR",
           "price_type": "reported_highlight",
@@ -28,7 +28,7 @@
           "verified_by_retailer": false
         },
         {
-          "product": "Camarão congelado",
+          "product": "🦐 Camarão congelado",
           "price": 7.68,
           "currency": "EUR",
           "price_type": "reported_highlight",
@@ -36,7 +36,7 @@
           "verified_by_retailer": false
         },
         {
-          "product": "Polvo limpo Brasmar",
+          "product": "🐙 Polvo limpo Brasmar",
           "price": 11.99,
           "currency": "EUR",
           "price_type": "reported_highlight",
@@ -45,7 +45,7 @@
         }
       ],
       "source": "Blog 200%",
-      "verification": "Fonte independente; confirmar condições e preço na loja"
+      "verification": "Fonte independente; confirmar na loja"
     },
     {
       "id": "778888f494760c",
@@ -57,7 +57,7 @@
       "region": "Açores",
       "offers": [
         {
-          "product": "Manta Polar Oliverun",
+          "product": "🛏️ Manta Polar Oliverun",
           "price": 2.89,
           "currency": "EUR",
           "price_type": "reported_highlight",
@@ -65,7 +65,7 @@
           "verified_by_retailer": false
         },
         {
-          "product": "Máquina de Waffles Hoffen",
+          "product": "🧇 Máquina de Waffles Hoffen",
           "price": 14.99,
           "currency": "EUR",
           "price_type": "reported_highlight",
@@ -73,7 +73,7 @@
           "verified_by_retailer": false
         },
         {
-          "product": "Fonte de chocolate Jocca",
+          "product": "🍫 Fonte de chocolate Jocca",
           "price": 19.99,
           "currency": "EUR",
           "price_type": "reported_highlight",
@@ -81,7 +81,7 @@
           "verified_by_retailer": false
         },
         {
-          "product": "Faqueiro dourado Smukee - 16 peças",
+          "product": "🍴 Faqueiro dourado Smukee - 16 peças",
           "price": 14.99,
           "currency": "EUR",
           "price_type": "reported_highlight",
@@ -89,7 +89,7 @@
           "verified_by_retailer": false
         },
         {
-          "product": "Tablet educativo Elefun",
+          "product": "💻 Tablet educativo Elefun",
           "price": 12.99,
           "currency": "EUR",
           "price_type": "reported_highlight",
@@ -98,7 +98,7 @@
         }
       ],
       "source": "Blog 200%",
-      "verification": "Fonte independente; confirmar condições e preço na loja"
+      "verification": "Fonte independente; confirmar na loja"
     },
     {
       "id": "33d76b3c33b346",
@@ -110,7 +110,7 @@
       "region": "Não especificado",
       "offers": [
         {
-          "product": "Creme Revitalift Laser L'Oréal FPS25 50 ml",
+          "product": "💆‍♀️ Creme Revitalift Laser L'Oréal FPS25 50 ml",
           "price": 19.49,
           "currency": "EUR",
           "price_type": "reported_highlight",
@@ -118,7 +118,7 @@
           "verified_by_retailer": false
         },
         {
-          "product": "Bálsamo Labial Gluta-Hya Vaseline 10 ml",
+          "product": "💄 Bálsamo Labial Gluta-Hya Vaseline 10 ml",
           "price": 7.49,
           "currency": "EUR",
           "price_type": "reported_highlight",
@@ -127,7 +127,156 @@
         }
       ],
       "source": "Blog 200%",
-      "verification": "Fonte independente; confirmar condições e preço na loja"
+      "verification": "Fonte independente; confirmar na loja"
+    },
+    {
+      "id": "0543a95f6c945b",
+      "store": "Continente",
+      "title": "CONTINENTE Caça Produtos: Eau de Toilette MYLABEL, Bombons Bem Me Quer e Congelados de 15 dezembro a 4 janeiro",
+      "source_url": "https://blog200porcento.com/continente-caca-produtos-eau-de-toilette-mylabel-bombons-bem-me-quer-e-congelados-de-15-dezembro-a-4-janeiro-319286",
+      "valid_from": "2026-12-15",
+      "valid_until": "2027-01-04",
+      "region": "Não especificado",
+      "offers": [
+        {
+          "product": "Bites de Queijo Cheddar Continente - 250 g",
+          "price": 2.39,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/continente-caca-produtos-eau-de-toilette-mylabel-bombons-bem-me-quer-e-congelados-de-15-dezembro-a-4-janeiro-319286",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Ambientador Spray Bosque de Inverno Continente - 250 ml",
+          "price": 2.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/continente-caca-produtos-eau-de-toilette-mylabel-bombons-bem-me-quer-e-congelados-de-15-dezembro-a-4-janeiro-319286",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Ambientador Spray Caramelo Salgado Continente - 250 ml",
+          "price": 2.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/continente-caca-produtos-eau-de-toilette-mylabel-bombons-bem-me-quer-e-congelados-de-15-dezembro-a-4-janeiro-319286",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Bombons de Chocolate de Leite Cremosos Bem Me Quer - 196 g",
+          "price": 3.49,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/continente-caca-produtos-eau-de-toilette-mylabel-bombons-bem-me-quer-e-congelados-de-15-dezembro-a-4-janeiro-319286",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Bombons de Chocolate Branco Cremosos Bem Me Quer - 196 g",
+          "price": 3.49,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/continente-caca-produtos-eau-de-toilette-mylabel-bombons-bem-me-quer-e-congelados-de-15-dezembro-a-4-janeiro-319286",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Bombons de Chocolate de Leite e Speculoos Cremosos Bem Me Quer - 196 g",
+          "price": 3.49,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/continente-caca-produtos-eau-de-toilette-mylabel-bombons-bem-me-quer-e-congelados-de-15-dezembro-a-4-janeiro-319286",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Folhado de Salmão e Espinafres Continente - 2 un.",
+          "price": 5.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/continente-caca-produtos-eau-de-toilette-mylabel-bombons-bem-me-quer-e-congelados-de-15-dezembro-a-4-janeiro-319286",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Eau de Toilette The Classic MYLABEL - 100 ml",
+          "price": 7.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/continente-caca-produtos-eau-de-toilette-mylabel-bombons-bem-me-quer-e-congelados-de-15-dezembro-a-4-janeiro-319286",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Eau de Toilette The Voyager MYLABEL - 100 ml",
+          "price": 7.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/continente-caca-produtos-eau-de-toilette-mylabel-bombons-bem-me-quer-e-congelados-de-15-dezembro-a-4-janeiro-319286",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Eau de Toilette The Mastermind MYLABEL - 100 ml",
+          "price": 7.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/continente-caca-produtos-eau-de-toilette-mylabel-bombons-bem-me-quer-e-congelados-de-15-dezembro-a-4-janeiro-319286",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Eau de Toilette The Deep MYLABEL - 100 ml",
+          "price": 7.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/continente-caca-produtos-eau-de-toilette-mylabel-bombons-bem-me-quer-e-congelados-de-15-dezembro-a-4-janeiro-319286",
+          "verified_by_retailer": false
+        }
+      ],
+      "source": "Blog 200%",
+      "verification": "Fonte independente; confirmar na loja"
+    },
+    {
+      "id": "0572ed3ba6d654",
+      "store": "Continente",
+      "title": "CONTINENTE Bom Dia Abertura Amares: 10% em cartão Continente até 27 de dezembro e ofertas até 4 de janeiro",
+      "source_url": "https://blog200porcento.com/continente-bom-dia-abertura-amares-10-em-cartao-continente-ate-27-de-dezembro-e-ofertas-ate-4-de-janeiro-319365",
+      "valid_from": "2026-12-21",
+      "valid_until": "2027-01-04",
+      "region": "Continente Bom Dia",
+      "offers": [],
+      "source": "Blog 200%",
+      "verification": "Fonte independente; confirmar na loja"
+    },
+    {
+      "id": "f20595f479b6ec",
+      "store": "Continente",
+      "title": "CONTINENTE Abertura Arouca: 10% em cartão até 27 de dezembro e ofertas até 4 de janeiro",
+      "source_url": "https://blog200porcento.com/continente-abertura-arouca-10-em-cartao-ate-27-de-dezembro-e-ofertas-ate-4-de-janeiro-319363",
+      "valid_from": "2026-12-21",
+      "valid_until": "2027-01-04",
+      "region": "Não especificado",
+      "offers": [],
+      "source": "Blog 200%",
+      "verification": "Fonte independente; confirmar na loja"
+    },
+    {
+      "id": "408a5e0009a68d",
+      "store": "Continente",
+      "title": "Antevisão Folheto CONTINENTE Bom Dia Valpaços: 10% em cartão de 18 a 20 dez e ofertas até 4 de janeiro",
+      "source_url": "https://blog200porcento.com/antevisao-folheto-continente-bom-dia-valpacos-10-em-cartao-de-18-a-20-dez-e-ofertas-ate-4-de-janeiro-319335",
+      "valid_from": "2026-12-18",
+      "valid_until": "2027-01-04",
+      "region": "Continente Bom Dia",
+      "offers": [],
+      "source": "Blog 200%",
+      "verification": "Fonte independente; confirmar na loja"
+    },
+    {
+      "id": "8739c28e83a777",
+      "store": "Continente",
+      "title": "Antevisão Folheto CONTINENTE Bom Dia Abertura Moreira de Cónegos: promoções de 18 de dezembro a 4 de janeiro",
+      "source_url": "https://blog200porcento.com/antevisao-folheto-continente-bom-dia-abertura-moreira-de-conegos-promocoes-de-18-de-dezembro-a-4-de-janeiro-319334",
+      "valid_from": "2026-12-18",
+      "valid_until": "2027-01-04",
+      "region": "Continente Bom Dia",
+      "offers": [],
+      "source": "Blog 200%",
+      "verification": "Fonte independente; confirmar na loja"
     },
     {
       "id": "32a7f36ad40012",
@@ -139,7 +288,7 @@
       "region": "Não especificado",
       "offers": [],
       "source": "Blog 200%",
-      "verification": "Fonte independente; confirmar condições e preço na loja"
+      "verification": "Fonte independente; confirmar na loja"
     },
     {
       "id": "28610c4f6b5c95",
@@ -151,19 +300,7 @@
       "region": "Não especificado",
       "offers": [],
       "source": "Blog 200%",
-      "verification": "Fonte independente; confirmar condições e preço na loja"
-    },
-    {
-      "id": "d4f4eb247ffbb4",
-      "store": "Continente",
-      "title": "Antevisão Folheto CONTINENTE Encomendas de Natal Promoções de 27 outubro a 31 dezembro",
-      "source_url": "https://blog200porcento.com/antevisao-folheto-continente-encomendas-de-natal-promocoes-de-27-outubro-a-31-dezembro-318553",
-      "valid_from": "2026-10-27",
-      "valid_until": "2026-12-31",
-      "region": "Não especificado",
-      "offers": [],
-      "source": "Blog 200%",
-      "verification": "Fonte independente; confirmar condições e preço na loja"
+      "verification": "Fonte independente; confirmar na loja"
     },
     {
       "id": "c33dd45da396fa",
@@ -175,9 +312,21 @@
       "region": "Não especificado",
       "offers": [],
       "source": "Blog 200%",
-      "verification": "Fonte independente; confirmar condições e preço na loja"
+      "verification": "Fonte independente; confirmar na loja"
+    },
+    {
+      "id": "d4f4eb247ffbb4",
+      "store": "Continente",
+      "title": "Antevisão Folheto CONTINENTE Encomendas de Natal Promoções de 27 outubro a 31 dezembro",
+      "source_url": "https://blog200porcento.com/antevisao-folheto-continente-encomendas-de-natal-promocoes-de-27-outubro-a-31-dezembro-318553",
+      "valid_from": "2026-10-27",
+      "valid_until": "2026-12-31",
+      "region": "Não especificado",
+      "offers": [],
+      "source": "Blog 200%",
+      "verification": "Fonte independente; confirmar na loja"
     }
   ],
-  "errors": [],
-  "checked_posts": 36
+  "checked_posts": 100,
+  "errors": []
 }
