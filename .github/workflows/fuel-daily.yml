@@ -37,4 +37,3 @@ jobs:
         with:
           path: ${{ env.SITE }}
       - uses: actions/deploy-pages@v4
-          fi
