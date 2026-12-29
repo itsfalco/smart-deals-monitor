@@ -1,9 +1,1005 @@
-<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Smart Deals | Oportunidades</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"><style>
-:root{font-family:Manrope,system-ui,sans-serif;color:#16243b;background:#f3f6fb}*{box-sizing:border-box}body{margin:0}header{background:#12213e;color:white;padding:24px max(18px,calc((100vw - 1260px)/2))}h1{font-size:clamp(27px,4vw,40px);margin:8px 0}header p{color:#bdcde2}nav{display:flex;gap:12px;margin:20px 0;flex-wrap:wrap}nav a{color:white;border:1px solid #526781;border-radius:11px;padding:10px 16px;text-decoration:none;font-weight:800}nav a.active{background:#9be8d0;color:#10233d}main{max-width:1300px;margin:auto;padding:24px 18px;display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:20px}.panel,.card{background:white;border:1px solid #dce5f2;border-radius:16px;padding:17px;box-shadow:0 4px 18px #13274609}h2{font-size:21px}.filters{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:18px}input,select,button{font:inherit;padding:11px;border-radius:10px;border:1px solid #cdd8e8;background:white}button{background:#2053c4;color:white;cursor:pointer}.filters input{flex:1;min-width:180px}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:13px}.card h3{font-size:16px;min-height:45px}.price{color:#087a58;font-size:27px;font-weight:800}.badge{font-size:12px;color:#735419;background:#fff1ce;padding:5px 8px;border-radius:15px}.small{font-size:12px;color:#64748b}a{color:#2053c4}.flyer{border-bottom:1px solid #e5ebf2;padding:12px 0}.flyer:last-child{border:0}.note{margin:16px 0;padding:12px;border-radius:10px;background:#fff5dc;color:#745515;font-size:12px}#answer{white-space:pre-wrap;line-height:1.6;margin-top:14px}.question{display:flex;gap:8px}.question input{flex:1;min-width:0}footer{text-align:center;padding:24px;color:#64748b;font-size:12px}@media(max-width:850px){main{display:block}aside{margin-top:20px}}@media(max-width:500px){.question{flex-direction:column}}
-</style></head><body><header><div style="font-weight:800;color:#9be8d0">✦ SMART DEALS MONITOR</div><h1>Oportunidades da semana</h1><p>Produtos dos quatro supermercados. Folhetos na barra lateral.</p><nav><a class="active" href="./index.html">🛒 Oportunidades</a><a href="./combustivel.html">⛽ Combustíveis</a></nav><div id="updated" class="small" style="color:#c4d2e5">A carregar...</div></header><main><section><h2>🔥 Produtos em destaque <span id="count" class="small"></span></h2><div class="filters"><input id="query" placeholder="Pesquisar produtos, marcas, categorias..."><select id="store"><option value="">Todos os supermercados</option><option>Continente</option><option>Lidl</option><option>ALDI</option><option>Pingo Doce</option></select><select id="period"><option value="all">Atuais e próximos</option><option value="current">Em vigor</option><option value="upcoming">Em breve</option></select></div><div id="products" class="grid"></div><p class="note">Preços reportados pelo Blog 200%, fonte independente. Confirmar condições na publicação e na loja. Campanhas regionais são identificadas e não devem ser presumidas nacionais.</p><div class="panel"><h2>💬 Assistente de compras</h2><p class="small">Pesquisa e compara os dados disponíveis, incluindo lojas, validade e preços. Não é um modelo de IA generativa e não inventa descontos.</p><div class="question"><input id="ask" placeholder="Ex.: onde há café? compara produtos; o que começa em breve?"><button id="send">Analisar</button></div><div id="answer" aria-live="polite">Pergunta por um produto, supermercado ou campanha.</div></div></section><aside class="panel"><h2>📚 Folhetos</h2><p class="small">Campanhas atuais e próximas</p><div id="flyers"></div></aside></main><footer>Smart Deals · Fonte de campanhas: Blog 200%</footer><script>
-const $=id=>document.getElementById(id);let db={campaigns:[]};const today=()=>new Date().toLocaleDateString('sv-SE');const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const euro=x=>Number(x).toLocaleString('pt-PT',{style:'currency',currency:'EUR'});const state=c=>today()<c.valid_from?'upcoming':today()>c.valid_until?'expired':'current';const norm=x=>String(x||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
-function campaigns(){return(db.campaigns||[]).filter(c=>state(c)!=='expired'&&(!$('store').value||c.store===$('store').value)&&($('period').value==='all'||state(c)===$('period').value))}function items(){let q=norm($('query').value),arr=[];for(let c of campaigns())for(let o of c.offers||[]){if(!q||norm(o.product+' '+c.store+' '+c.title).includes(q))arr.push({...o,store:c.store,from:c.valid_from,to:c.valid_until,region:c.region,source:c.source_url,status:state(c)})}return arr.sort((a,b)=>(a.status==='current'?0:1)-(b.status==='current'?0:1)||a.store.localeCompare(b.store)||a.product.localeCompare(b.product))}
-function render(){let a=items(),cs=campaigns();$('count').textContent=`(${a.length})`;$('products').replaceChildren();if(!a.length)$('products').textContent='Sem produtos para estes filtros.';for(let o of a){let e=document.createElement('article');e.className='card';e.innerHTML=`<strong>${esc(o.store)}</strong><p class="badge">${o.status==='upcoming'?'📅 Em breve':'🔵 Em vigor'} · preço reportado</p><h3>${esc(o.product)}</h3><div class="price">${euro(o.price)}</div><p class="small">${esc(o.from)} a ${esc(o.to)} · ${esc(o.region)}</p><a href="${esc(o.source)}" target="_blank" rel="noopener noreferrer">Ver fonte ↗</a>`;$('products').append(e)}$('flyers').replaceChildren();for(let c of cs){let e=document.createElement('div');e.className='flyer';e.innerHTML=`<b>${esc(c.store)}</b><p>${esc(c.title)}</p><p class="small">${esc(c.valid_from)} a ${esc(c.valid_until)} · ${esc(c.region)}</p><a href="${esc(c.source_url)}" target="_blank" rel="noopener noreferrer">Ver folheto ↗</a>`;$('flyers').append(e)}}
-function answer(){const q=norm($('ask').value.trim());if(!q){$('answer').textContent='Escreve uma pergunta.';return}const all=items(),stores=['continente','lidl','aldi','pingo doce'];let result=[];let matches=all.filter(o=>norm(o.product+' '+o.store).includes(q));const words=q.split(/\s+/).filter(w=>w.length>=4&&!['onde','esta','existe','quais','produtos','precos','promocao','promocoes','quanto','comparar','compara','semana','melhores','baratos'].includes(w));if(!matches.length)matches=all.filter(o=>words.some(w=>norm(o.product+' '+o.store).includes(w)));if(/breve|futur|proxim/.test(q))matches=all.filter(o=>o.status==='upcoming');if(/vigor|agora|hoje/.test(q))matches=all.filter(o=>o.status==='current');if(/quantos|total/.test(q))result.push(`${all.length} produtos nos filtros atuais, de ${new Set(all.map(o=>o.store)).size} supermercados.`);if(/compara|comparar|barato|mais baixo|mais caro/.test(q)&&matches.length>1)matches.sort((a,b)=>a.price-b.price);if(matches.length)result.push(...matches.slice(0,12).map(o=>`${o.product} · ${euro(o.price)} · ${o.store} · ${o.status==='upcoming'?'em breve':'em vigor'} até ${o.to}`));else if(!result.length)result.push('Não encontrei produtos correspondentes nos dados disponíveis. Isto não prova que não existam no folheto.');if(/compara|comparar|barato/.test(q))result.push('Atenção: comparar preços absolutos não garante equivalência de quantidade ou qualidade.');$('answer').textContent=result.join('\n')}
-for(let id of ['query','store','period'])$(id).addEventListener('input',render);$('send').onclick=answer;$('ask').addEventListener('keydown',e=>{if(e.key==='Enter')answer()});fetch('./data/weekly.json?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.json()}).then(j=>{db=j;$('updated').textContent='Atualizado: '+new Date(j.updated_at).toLocaleString('pt-PT');render()}).catch(()=>{$('updated').textContent='Dados indisponíveis';render()});
-</script></body></html>
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smart Deals | Compras inteligentes</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  font-family: Manrope, system-ui, sans-serif;
+  color: #172b26;
+  background: #fafbf8;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+button, input, select { font: inherit; }
+button { cursor: pointer; }
+a { color: inherit; }
+
+.wrap {
+  max-width: 1160px;
+  margin: auto;
+  padding: 0 22px;
+}
+
+.header {
+  background: white;
+  border-bottom: 1px solid #e5ebe6;
+}
+
+.nav {
+  min-height: 74px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -.8px;
+}
+
+.logo span { color: #087f5b; }
+
+.links {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.links a, .links button {
+  border: 0;
+  background: transparent;
+  text-decoration: none;
+  padding: 12px 15px;
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.links .active {
+  background: #ddf5e8;
+  color: #125a43;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1.7fr .9fr;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.feature {
+  background: #063e30;
+  color: white;
+  border-radius: 21px;
+  padding: 38px 34px;
+  min-height: 265px;
+  position: relative;
+  overflow: hidden;
+}
+
+.feature::after {
+  content: "";
+  position: absolute;
+  right: -80px;
+  top: -110px;
+  width: 340px;
+  height: 340px;
+  border: 1px solid #ffffff22;
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 38px #ffffff08,
+    0 0 0 90px #ffffff05;
+  pointer-events: none;
+}
+
+.feature h1 {
+  font-size: clamp(30px, 4vw, 44px);
+  letter-spacing: -1.8px;
+  line-height: 1.12;
+  margin: 0 0 14px;
+  position: relative;
+  z-index: 1;
+}
+
+.feature p {
+  color: #d4e7df;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0 0 22px;
+  position: relative;
+  z-index: 1;
+}
+
+.search {
+  width: 100%;
+  max-width: 500px;
+  background: white;
+  color: #193a2d;
+  border: 0;
+  border-radius: 13px;
+  padding: 15px 18px;
+  position: relative;
+  z-index: 1;
+}
+
+.quick {
+  background: #ddf5e8;
+  border-radius: 21px;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 12px;
+}
+
+.quick h2 {
+  font-size: 22px;
+  margin: 0;
+}
+
+.quick p {
+  font-size: 13px;
+  color: #3e6253;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.primary {
+  background: #064936;
+  color: white;
+  border: 0;
+  padding: 13px 17px;
+  border-radius: 12px;
+  font-weight: 800;
+}
+
+.subaction {
+  color: #0c5d43;
+  font-size: 13px;
+  font-weight: 800;
+  text-decoration: none;
+  padding: 8px 0;
+}
+
+.main {
+  padding-top: 38px;
+  padding-bottom: 85px;
+}
+
+.heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.heading h2 {
+  font-size: 25px;
+  letter-spacing: -1px;
+  margin: 0;
+}
+
+.hint {
+  color: #77847d;
+  font-size: 12px;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-bottom: 18px;
+}
+
+.controls button,
+.controls select {
+  background: white;
+  border: 1px solid #d6e1da;
+  color: #2b483b;
+  border-radius: 99px;
+  padding: 10px 15px;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.controls button.active {
+  background: #087f5b;
+  border-color: #087f5b;
+  color: white;
+}
+
+.controls select {
+  margin-left: auto;
+  border-radius: 11px;
+  max-width: 225px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 13px;
+}
+
+.card {
+  background: white;
+  border: 1px solid #e1e8e2;
+  border-radius: 17px;
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  min-width: 0;
+}
+
+.thumb {
+  width: 92px;
+  height: 100px;
+  background: #eef5ee;
+  border-radius: 13px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+  font-size: 33px;
+}
+
+.info {
+  min-width: 0;
+  flex: 1;
+}
+
+.store {
+  display: inline-block;
+  background: #dff5e8;
+  color: #125d44;
+  font-size: 10px;
+  font-weight: 800;
+  padding: 5px 9px;
+  border-radius: 20px;
+}
+
+.info h3 {
+  font-size: 14px;
+  line-height: 1.4;
+  margin: 7px 0 4px;
+  overflow-wrap: anywhere;
+}
+
+.price {
+  color: #087f5b;
+  font-size: 24px;
+  font-weight: 800;
+  margin: 5px 0;
+}
+
+.meta {
+  color: #74837a;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 9px;
+}
+
+.actions a,
+.actions button {
+  background: transparent;
+  border: 0;
+  color: #087f5b;
+  font-size: 11px;
+  font-weight: 800;
+  text-decoration: none;
+  padding: 0;
+}
+
+.empty {
+  grid-column: 1 / -1;
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  color: #64756a;
+}
+
+.footnote {
+  color: #75847b;
+  font-size: 12px;
+  line-height: 1.65;
+  margin: 15px 0 28px;
+}
+
+.flyerbox {
+  background: white;
+  border: 1px solid #e1e8e2;
+  border-radius: 20px;
+  padding: 22px;
+}
+
+.flyerhead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.flyerhead h2 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.flyerhead button {
+  background: transparent;
+  border: 0;
+  color: #087f5b;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.flyers {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.flyer {
+  background: #f4f7f2;
+  border: 1px solid #e6ebe5;
+  border-radius: 12px;
+  padding: 15px;
+  min-width: 0;
+}
+
+.flyer b {
+  color: #135a42;
+  font-size: 12px;
+}
+
+.flyer p {
+  color: #5f7367;
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+.flyer a {
+  color: #087f5b;
+  font-size: 11px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.footer {
+  padding: 22px 0;
+  border-top: 1px solid #e3ebe4;
+  color: #78877e;
+  font-size: 11px;
+}
+
+.mobile-nav { display: none; }
+
+.dialog {
+  border: 1px solid #dce8dd;
+  border-radius: 20px;
+  max-width: 520px;
+  width: calc(100% - 24px);
+  padding: 22px;
+}
+
+.dialog::backdrop {
+  background: #0b302a88;
+}
+
+.dialog .close {
+  float: right;
+  background: #eef4ef;
+  border: 0;
+  border-radius: 9px;
+  padding: 7px 11px;
+}
+
+.basketrow {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  border-bottom: 1px solid #e8ede8;
+  padding: 11px 0;
+  font-size: 12px;
+}
+
+.basketrow button {
+  background: transparent;
+  border: 0;
+  color: #9b3e37;
+}
+
+.basketnote {
+  font-size: 12px;
+  color: #6c7f70;
+  line-height: 1.5;
+}
+
+@media (max-width: 800px) {
+  .hero { grid-template-columns: 1fr; }
+
+  .quick {
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+
+  .quick p { display: none; }
+}
+
+@media (max-width: 600px) {
+  .wrap { padding: 0 14px; }
+
+  .nav { height: 62px; min-height: 62px; }
+  .links { display: none; }
+
+  .hero {
+    margin-top: 12px;
+    gap: 10px;
+  }
+
+  .feature {
+    padding: 26px 22px;
+    min-height: 0;
+  }
+
+  .feature h1 { font-size: 31px; }
+
+  .quick {
+    padding: 16px;
+    border-radius: 14px;
+  }
+
+  .quick h2 { font-size: 15px; }
+
+  .quick .primary {
+    font-size: 12px;
+    padding: 10px 12px;
+  }
+
+  .quick .subaction {
+    width: 100%;
+    font-size: 12px;
+  }
+
+  .main { padding-top: 26px; }
+  .heading h2 { font-size: 21px; }
+
+  .cards {
+    grid-template-columns: 1fr;
+    gap: 9px;
+  }
+
+  .card {
+    padding: 11px;
+    gap: 12px;
+  }
+
+  .thumb {
+    width: 73px;
+    height: 84px;
+    font-size: 28px;
+  }
+
+  .info h3 { font-size: 13px; }
+  .price { font-size: 20px; }
+
+  .controls select {
+    margin-left: 0;
+    width: 100%;
+    max-width: none;
+  }
+
+  .flyers {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .mobile-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: white;
+    border-top: 1px solid #e0e8e2;
+    display: flex;
+    justify-content: space-around;
+    z-index: 5;
+    padding: 9px 2px max(9px, env(safe-area-inset-bottom));
+  }
+
+  .mobile-nav a,
+  .mobile-nav button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+    text-decoration: none;
+    color: #4d675a;
+    border: 0;
+    background: transparent;
+    font-size: 10px;
+    padding: 3px;
+  }
+
+  .mobile-nav strong {
+    font-size: 19px;
+    font-weight: 500;
+  }
+
+  .mobile-nav .active { color: #087f5b; }
+}
+</style>
+</head>
+
+<body>
+
+<header class="header">
+  <div class="wrap nav">
+    <div class="logo"><span>✦</span> Smart Deals</div>
+
+    <nav class="links">
+      <a class="active" href="./index.html">Início</a>
+      <a href="#destaques">Explorar</a>
+      <button type="button" data-open-basket>Cabaz</button>
+      <a href="./combustivel.html">Combustíveis</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="hero">
+
+    <section class="feature">
+      <h1>Onde compensa<br>comprar?</h1>
+      <p>Explora preços e planeia as compras da semana.</p>
+      <input
+        class="search"
+        id="search"
+        type="search"
+        placeholder="Pesquisar produtos…"
+        aria-label="Pesquisar produtos"
+      >
+    </section>
+
+    <section class="quick">
+      <h2>🧺 O teu cabaz</h2>
+      <p>Guarda produtos e prepara a próxima lista de compras.</p>
+      <button class="primary" type="button" data-open-basket>
+        Criar lista
+      </button>
+      <a class="subaction" href="./combustivel.html">
+        Comparar combustíveis →
+      </a>
+    </section>
+
+  </div>
+</div>
+
+<main class="wrap main">
+
+  <section id="destaques">
+    <div class="heading">
+      <h2>Destaques da semana</h2>
+      <span class="hint" id="updated">A carregar…</span>
+    </div>
+
+    <div class="controls">
+      <button type="button" class="active" data-period="current">
+        Em vigor
+      </button>
+      <button type="button" data-period="upcoming">
+        Em breve
+      </button>
+      <button type="button" data-period="all">
+        Todas
+      </button>
+
+      <select id="store" aria-label="Filtrar supermercado">
+        <option value="">Todos os supermercados</option>
+        <option>Continente</option>
+        <option>Lidl</option>
+        <option>ALDI</option>
+        <option>Pingo Doce</option>
+      </select>
+    </div>
+
+    <div class="cards" id="cards" aria-live="polite"></div>
+
+    <p class="footnote">
+      Os preços são destaques reportados pelo Blog 200%,
+      não necessariamente os melhores preços do mercado.
+      Sem histórico validado, não atribuímos classificações de poupança.
+      As campanhas regionais são identificadas.
+    </p>
+  </section>
+
+  <section class="flyerbox" id="folhetos">
+    <div class="flyerhead">
+      <h2>Folhetos da semana</h2>
+      <button id="toggleFlyers" type="button">Ver todos ↓</button>
+    </div>
+    <div class="flyers" id="flyers"></div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    Smart Deals Monitor · Fonte: Blog 200% ·
+    Confirma preços, datas e condições na loja.
+  </div>
+</footer>
+
+<nav class="mobile-nav" aria-label="Navegação móvel">
+  <a class="active" href="./index.html">
+    <strong>⌂</strong>Início
+  </a>
+  <a href="#destaques">
+    <strong>⌕</strong>Explorar
+  </a>
+  <button type="button" data-open-basket>
+    <strong>🧺</strong>Cabaz
+  </button>
+  <a href="./combustivel.html">
+    <strong>⛽</strong>Combustível
+  </a>
+  <a href="#folhetos">
+    <strong>▤</strong>Folhetos
+  </a>
+</nav>
+
+<dialog id="basket" class="dialog">
+  <button class="close" id="closeBasket" type="button">✕</button>
+  <h2>O teu cabaz</h2>
+  <p class="basketnote">
+    Lista guardada neste navegador.
+    Ainda não calcula o supermercado mais barato.
+  </p>
+  <div id="basketItems"></div>
+  <p id="basketTotal" class="basketnote"></p>
+  <button class="primary" id="clearBasket" type="button">
+    Limpar lista
+  </button>
+</dialog>
+
+<script>
+const $ = id => document.getElementById(id);
+
+const euro = n => Number(n).toLocaleString('pt-PT', {
+  style: 'currency',
+  currency: 'EUR'
+});
+
+const norm = s => String(s || '')
+  .normalize('NFD')
+  .replace(/[\u0300-\u036f]/g, '')
+  .toLowerCase();
+
+const today = () => {
+  const d = new Date();
+  return [
+    d.getFullYear(),
+    String(d.getMonth() + 1).padStart(2, '0'),
+    String(d.getDate()).padStart(2, '0')
+  ].join('-');
+};
+
+let db = { campaigns: [] };
+let period = 'current';
+let showAllFlyers = false;
+let basket = [];
+
+try {
+  basket = JSON.parse(
+    localStorage.getItem('smartdeals-basket-v1') || '[]'
+  );
+  if (!Array.isArray(basket)) basket = [];
+} catch {
+  basket = [];
+}
+
+function state(c) {
+  if (today() < c.valid_from) return 'upcoming';
+  if (today() > c.valid_until) return 'expired';
+  return 'current';
+}
+
+function filteredCampaigns() {
+  return db.campaigns.filter(c => {
+    const valid = period === 'all'
+      ? state(c) !== 'expired'
+      : state(c) === period;
+
+    return valid &&
+      (!$('store').value || c.store === $('store').value);
+  });
+}
+
+function products() {
+  const q = norm($('search').value);
+  const result = [];
+
+  for (const c of filteredCampaigns()) {
+    for (const o of c.offers || []) {
+      if (!q || norm(o.product + ' ' + c.store + ' ' + c.title).includes(q)) {
+        result.push({
+          ...o,
+          store: c.store,
+          from: c.valid_from,
+          to: c.valid_until,
+          region: c.region,
+          source: c.source_url,
+          campaign_id: c.id
+        });
+      }
+    }
+  }
+
+  return result.sort((a, b) =>
+    a.store.localeCompare(b.store) ||
+    a.product.localeCompare(b.product)
+  );
+}
+
+function icon(name) {
+  const n = norm(name);
+
+  if (/cafe|capsula/.test(n)) return '☕';
+  if (/azeite|oleo/.test(n)) return '🫒';
+  if (/leite|iogurte/.test(n)) return '🥛';
+  if (/arroz|massa/.test(n)) return '🍚';
+  if (/detergente|limpeza/.test(n)) return '🧴';
+  if (/laranja|fruta/.test(n)) return '🍊';
+  if (/chocolate|bombom/.test(n)) return '🍫';
+
+  return '▧';
+}
+
+function text(tag, value, cls) {
+  const el = document.createElement(tag);
+  el.textContent = value;
+  if (cls) el.className = cls;
+  return el;
+}
+
+function render() {
+  const list = products();
+  const root = $('cards');
+
+  root.replaceChildren();
+
+  if (!list.length) {
+    root.append(
+      text('div',
+        'Sem produtos para estes filtros. Experimenta “Todas” ou outra pesquisa.',
+        'empty')
+    );
+  }
+
+  for (const o of list) {
+    const card = document.createElement('article');
+    card.className = 'card';
+
+    const thumb = text('div', icon(o.product), 'thumb');
+    thumb.title = 'Ilustração de categoria, não fotografia do produto';
+
+    const info = document.createElement('div');
+    info.className = 'info';
+
+    info.append(
+      text('span', o.store, 'store'),
+      text('h3', o.product),
+      text('div', euro(o.price), 'price'),
+      text(
+        'div',
+        `${o.from} a ${o.to} · ${o.region || 'Região não indicada'}`,
+        'meta'
+      )
+    );
+
+    const actions = document.createElement('div');
+    actions.className = 'actions';
+
+    const link = text('a', 'Ver fonte ↗');
+    link.href = o.source;
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+
+    const add = text('button', '+ Cabaz');
+    add.type = 'button';
+
+    add.addEventListener('click', () => {
+      basket.push({
+        id: o.campaign_id + '|' + o.product,
+        name: o.product,
+        store: o.store,
+        price: Number(o.price)
+      });
+
+      saveBasket();
+      add.textContent = '✓ Adicionado';
+    });
+
+    actions.append(link, add);
+    info.append(actions);
+    card.append(thumb, info);
+    root.append(card);
+  }
+
+  renderFlyers();
+}
+
+function renderFlyers() {
+  const list = filteredCampaigns();
+  const root = $('flyers');
+
+  root.replaceChildren();
+
+  const visible = showAllFlyers ? list : list.slice(0, 4);
+
+  for (const c of visible) {
+    const el = document.createElement('article');
+    el.className = 'flyer';
+
+    el.append(
+      text('b', c.store),
+      text('p', c.title)
+    );
+
+    const link = text('a', 'Ver publicação ↗');
+    link.href = c.source_url;
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+
+    el.append(link);
+    root.append(el);
+  }
+
+  if (!list.length) {
+    root.append(text('p', 'Sem folhetos para estes filtros.', 'hint'));
+  }
+
+  $('toggleFlyers').textContent = showAllFlyers
+    ? 'Mostrar menos ↑'
+    : 'Ver todos ↓';
+}
+
+function saveBasket() {
+  localStorage.setItem(
+    'smartdeals-basket-v1',
+    JSON.stringify(basket)
+  );
+
+  renderBasket();
+}
+
+function renderBasket() {
+  const root = $('basketItems');
+  root.replaceChildren();
+
+  basket.forEach((o, i) => {
+    const row = document.createElement('div');
+    row.className = 'basketrow';
+
+    row.append(
+      text('span', `${o.name} · ${o.store} · ${euro(o.price)}`)
+    );
+
+    const remove = text('button', 'Remover');
+    remove.type = 'button';
+
+    remove.addEventListener('click', () => {
+      basket.splice(i, 1);
+      saveBasket();
+    });
+
+    row.append(remove);
+    root.append(row);
+  });
+
+  if (!basket.length) {
+    root.append(
+      text('p', 'A tua lista ainda está vazia.', 'basketnote')
+    );
+  }
+
+  const total = basket.reduce((sum, x) => sum + x.price, 0);
+
+  $('basketTotal').textContent = basket.length
+    ? `${basket.length} artigos · Soma dos preços reportados: ${euro(total)}. Não representa um cabaz comparável entre lojas.`
+    : '';
+}
+
+document.querySelectorAll('[data-period]').forEach(button => {
+  button.addEventListener('click', () => {
+    period = button.dataset.period;
+
+    document.querySelectorAll('[data-period]').forEach(b => {
+      b.classList.toggle('active', b === button);
+    });
+
+    render();
+  });
+});
+
+$('store').addEventListener('change', render);
+$('search').addEventListener('input', render);
+
+$('toggleFlyers').addEventListener('click', () => {
+  showAllFlyers = !showAllFlyers;
+  renderFlyers();
+});
+
+document.querySelectorAll('[data-open-basket]').forEach(button => {
+  button.addEventListener('click', () => {
+    renderBasket();
+    $('basket').showModal();
+  });
+});
+
+$('closeBasket').addEventListener('click', () => {
+  $('basket').close();
+});
+
+$('clearBasket').addEventListener('click', () => {
+  basket = [];
+  saveBasket();
+});
+
+fetch('./data/weekly.json?t=' + Date.now(), {
+  cache: 'no-store'
+})
+.then(response => {
+  if (!response.ok) {
+    throw new Error('HTTP ' + response.status);
+  }
+
+  return response.json();
+})
+.then(data => {
+  if (!Array.isArray(data.campaigns)) {
+    throw new Error('Formato inválido');
+  }
+
+  db = data;
+
+  $('updated').textContent = data.updated_at
+    ? 'Dados: ' + new Date(data.updated_at).toLocaleDateString('pt-PT')
+    : 'Data desconhecida';
+
+  render();
+})
+.catch(() => {
+  $('updated').textContent = 'Dados indisponíveis';
+
+  $('cards').replaceChildren(
+    text(
+      'div',
+      'Não foi possível carregar data/weekly.json. Confirma a localização do ficheiro.',
+      'empty'
+    )
+  );
+});
+</script>
+
+</body>
+</html>
