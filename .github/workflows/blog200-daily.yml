@@ -1,30 +1,41 @@
 name: Blog 200 Weekly Offers Sync
+
 on:
   workflow_dispatch:
   schedule:
     - cron: '17 6 * * *'
+
 permissions:
   contents: write
   pages: write
   id-token: write
+
 concurrency:
   group: smart-deals-blog-sync
   cancel-in-progress: false
+
 jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
+
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+
       - name: Install dependencies
         run: python -m pip install requests beautifulsoup4
-      - name: Collect current campaign summaries
+
+      - name: Locate project
         shell: bash
         run: |
           SCRIPT=$(find . -name 'blog200.py' -type f -print -quit)
@@ -34,23 +45,41 @@ jobs:
             exit 1
           fi
 
-          echo "Coletor encontrado: $SCRIPT"
-          python "$SCRIPT" --max-posts 36 --output site/data/weekly.json
-      - name: Commit only updated data
+          ROOT=$(dirname "$(dirname "$SCRIPT")")
+
+          echo "SCRIPT=$SCRIPT" >> "$GITHUB_ENV"
+          echo "PROJECT_ROOT=$ROOT" >> "$GITHUB_ENV"
+
+          echo "Projeto encontrado em: $ROOT"
+
+      - name: Collect current campaign summaries
+        shell: bash
+        run: |
+          python "$SCRIPT" \
+            --max-posts 36 \
+            --output "$PROJECT_ROOT/site/data/weekly.json"
+
+      - name: Commit updated data
+        shell: bash
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add site/data/weekly.json
+
+          git add "$PROJECT_ROOT/site/data/weekly.json"
+
           if ! git diff --cached --quiet; then
-            git commit -m 'Update weekly campaign highlights'
+            git commit -m "Update weekly campaign highlights"
             git push
           fi
-      - name: Configure Pages
+
+      - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
-      - name: Upload site
+
+      - name: Upload website
         uses: actions/upload-pages-artifact@v4
         with:
-          path: site
-      - name: Deploy site
+          path: ${{ env.PROJECT_ROOT }}/site
+
+      - name: Deploy website
         id: deployment
         uses: actions/deploy-pages@v4
