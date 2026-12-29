@@ -1,0 +1,67 @@
+name: Smart Deals - Validate and Publish
+
+on:
+  schedule:
+    - cron: '17 6 * * *'
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Find project
+        id: project
+        shell: bash
+        run: |
+          SCRIPT=$(find . -path '*/collector/build.py' -type f -print -quit)
+
+          if [ -z "$SCRIPT" ]; then
+            echo "ERRO: collector/build.py nao encontrado"
+            exit 1
+          fi
+
+          ROOT=$(dirname "$(dirname "$SCRIPT")")
+
+          echo "root=$ROOT" >> "$GITHUB_OUTPUT"
+
+      - name: Validate and build JSON
+        run: |
+          python "${{ steps.project.outputs.root }}/collector/build.py"
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload website
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: ${{ steps.project.outputs.root }}/site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Deploy website
+        id: deployment
+        uses: actions/deploy-pages@v4
