@@ -25,13 +25,17 @@ jobs:
           python fuel_collector.py --output "$SITE/data/fuel.json"
           echo "SITE=$SITE" >> "$GITHUB_ENV"
       - name: Commit fuel snapshot
+        shell: bash
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+
           git add "$SITE/data/fuel.json"
+
           if ! git diff --cached --quiet; then
             git commit -m 'Update DGEG fuel snapshot'
             git push
+          fi
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
