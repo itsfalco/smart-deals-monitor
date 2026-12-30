@@ -1,137 +1,7 @@
 {
-  "updated_at": "2026-12-29T11:58:03.138374+00:00",
+  "updated_at": "2026-12-30T07:16:31.143943+00:00",
   "source": "Blog 200%",
   "campaigns": [
-    {
-      "id": "687002f752d4ed",
-      "store": "ALDI",
-      "title": "Antevisão Folheto ALDI Bazar - 6 a 10 janeiro: Home Creation, Ferrex, Ambiano e Casalux",
-      "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
-      "valid_from": "2027-01-06",
-      "valid_until": "2027-01-10",
-      "region": "Não especificado",
-      "offers": [
-        {
-          "product": "Nas ferramentas, destaca-se o conjunto de brocas e pontas Ferrex de 204 peças por",
-          "price": 19.99,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
-          "verified_by_retailer": false
-        },
-        {
-          "product": "Almofada decorativa Home Creation",
-          "price": 6.99,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
-          "verified_by_retailer": false
-        },
-        {
-          "product": "Manta poncho Home Creation",
-          "price": 9.99,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
-          "verified_by_retailer": false
-        },
-        {
-          "product": "Conjunto de brocas e pontas Ferrex - 204 peças",
-          "price": 19.99,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
-          "verified_by_retailer": false
-        },
-        {
-          "product": "Aquecedor cerâmico design Ambiano",
-          "price": 14.99,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
-          "verified_by_retailer": false
-        },
-        {
-          "product": "Sortido de lâmpadas LED Casalux: desde",
-          "price": 1.99,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
-          "verified_by_retailer": false
-        },
-        {
-          "product": "Conjunto de 3 lâmpadas de filamento LED Casalux",
-          "price": 2.99,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
-          "verified_by_retailer": false
-        },
-        {
-          "product": "Tubos LED Casalux",
-          "price": 3.99,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
-          "verified_by_retailer": false
-        }
-      ],
-      "source": "Blog 200%",
-      "verification": "Fonte independente; confirmar na loja"
-    },
-    {
-      "id": "ea83b44a6aa69a",
-      "store": "Lidl",
-      "title": "Antevisão Folheto LIDL Bazar Oportunidades Promoções de 2 a 7 de janeiro: Esmara e PARKSIDE",
-      "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-oportunidades-promocoes-de-2-a-7-de-janeiro-esmara-e-parkside-319443",
-      "valid_from": "2027-01-02",
-      "valid_until": "2027-01-07",
-      "region": "Não especificado",
-      "offers": [
-        {
-          "product": "Projetor LED PARKSIDE",
-          "price": 7.99,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-oportunidades-promocoes-de-2-a-7-de-janeiro-esmara-e-parkside-319443",
-          "verified_by_retailer": false
-        },
-        {
-          "product": "Conjunto de lonas de proteção 1 × 10 m",
-          "price": 6.99,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-oportunidades-promocoes-de-2-a-7-de-janeiro-esmara-e-parkside-319443",
-          "verified_by_retailer": false
-        },
-        {
-          "product": "Pincéis planos - 5 peças",
-          "price": 2.99,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-oportunidades-promocoes-de-2-a-7-de-janeiro-esmara-e-parkside-319443",
-          "verified_by_retailer": false
-        },
-        {
-          "product": "Conjunto de x-atos - 33 peças",
-          "price": 2.99,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-oportunidades-promocoes-de-2-a-7-de-janeiro-esmara-e-parkside-319443",
-          "verified_by_retailer": false
-        },
-        {
-          "product": "Conjunto de transporte de móveis - 14 peças",
-          "price": 7.99,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-oportunidades-promocoes-de-2-a-7-de-janeiro-esmara-e-parkside-319443",
-          "verified_by_retailer": false
-        }
-      ],
-      "source": "Blog 200%",
-      "verification": "Fonte independente; confirmar na loja"
-    },
     {
       "id": "916df6694ab507",
       "store": "Lidl",
@@ -681,6 +551,136 @@
       "valid_until": "2026-12-31",
       "region": "Não especificado",
       "offers": [],
+      "source": "Blog 200%",
+      "verification": "Fonte independente; confirmar na loja"
+    },
+    {
+      "id": "687002f752d4ed",
+      "store": "ALDI",
+      "title": "Antevisão Folheto ALDI Bazar - 6 a 10 janeiro: Home Creation, Ferrex, Ambiano e Casalux",
+      "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
+      "valid_from": "2027-01-06",
+      "valid_until": "2027-01-10",
+      "region": "Não especificado",
+      "offers": [
+        {
+          "product": "Nas ferramentas, destaca-se o conjunto de brocas e pontas Ferrex de 204 peças por",
+          "price": 19.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Almofada decorativa Home Creation",
+          "price": 6.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Manta poncho Home Creation",
+          "price": 9.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Conjunto de brocas e pontas Ferrex - 204 peças",
+          "price": 19.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Aquecedor cerâmico design Ambiano",
+          "price": 14.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Sortido de lâmpadas LED Casalux: desde",
+          "price": 1.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Conjunto de 3 lâmpadas de filamento LED Casalux",
+          "price": 2.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Tubos LED Casalux",
+          "price": 3.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
+          "verified_by_retailer": false
+        }
+      ],
+      "source": "Blog 200%",
+      "verification": "Fonte independente; confirmar na loja"
+    },
+    {
+      "id": "ea83b44a6aa69a",
+      "store": "Lidl",
+      "title": "Antevisão Folheto LIDL Bazar Oportunidades Promoções de 2 a 7 de janeiro: Esmara e PARKSIDE",
+      "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-oportunidades-promocoes-de-2-a-7-de-janeiro-esmara-e-parkside-319443",
+      "valid_from": "2027-01-02",
+      "valid_until": "2027-01-07",
+      "region": "Não especificado",
+      "offers": [
+        {
+          "product": "Projetor LED PARKSIDE",
+          "price": 7.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-oportunidades-promocoes-de-2-a-7-de-janeiro-esmara-e-parkside-319443",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Conjunto de lonas de proteção 1 × 10 m",
+          "price": 6.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-oportunidades-promocoes-de-2-a-7-de-janeiro-esmara-e-parkside-319443",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Pincéis planos - 5 peças",
+          "price": 2.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-oportunidades-promocoes-de-2-a-7-de-janeiro-esmara-e-parkside-319443",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Conjunto de x-atos - 33 peças",
+          "price": 2.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-oportunidades-promocoes-de-2-a-7-de-janeiro-esmara-e-parkside-319443",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Conjunto de transporte de móveis - 14 peças",
+          "price": 7.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-oportunidades-promocoes-de-2-a-7-de-janeiro-esmara-e-parkside-319443",
+          "verified_by_retailer": false
+        }
+      ],
       "source": "Blog 200%",
       "verification": "Fonte independente; confirmar na loja"
     }
