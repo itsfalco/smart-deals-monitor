@@ -1,7 +1,476 @@
 {
-  "updated_at": "2026-12-30T07:16:31.143943+00:00",
+  "updated_at": "2026-12-31T07:18:32.108522+00:00",
   "source": "Blog 200%",
   "campaigns": [
+    {
+      "id": "687002f752d4ed",
+      "store": "ALDI",
+      "title": "Antevisão Folheto ALDI Bazar - 6 a 10 janeiro: Home Creation, Ferrex, Ambiano e Casalux",
+      "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
+      "valid_from": "2027-01-06",
+      "valid_until": "2027-01-10",
+      "region": "Não especificado",
+      "offers": [
+        {
+          "product": "Nas ferramentas, destaca-se o conjunto de brocas e pontas Ferrex de 204 peças por",
+          "price": 19.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Almofada decorativa Home Creation",
+          "price": 6.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Manta poncho Home Creation",
+          "price": 9.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Conjunto de brocas e pontas Ferrex - 204 peças",
+          "price": 19.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Aquecedor cerâmico design Ambiano",
+          "price": 14.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Sortido de lâmpadas LED Casalux: desde",
+          "price": 1.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Conjunto de 3 lâmpadas de filamento LED Casalux",
+          "price": 2.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Tubos LED Casalux",
+          "price": 3.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
+          "verified_by_retailer": false
+        }
+      ],
+      "source": "Blog 200%",
+      "verification": "Fonte independente; confirmar na loja"
+    },
+    {
+      "id": "011f12b173dfb0",
+      "store": "ALDI",
+      "title": "Antevisão Folheto ALDI Saldos de Abertura Promoções de 4 a 10 de janeiro: até 70% de desconto",
+      "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-saldos-de-abertura-promocoes-de-4-a-10-de-janeiro-ate-70-de-desconto-319456",
+      "valid_from": "2027-01-04",
+      "valid_until": "2027-01-10",
+      "region": "Não especificado",
+      "offers": [
+        {
+          "product": "Mini frigorífico portátil",
+          "price": 15.0,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-saldos-de-abertura-promocoes-de-4-a-10-de-janeiro-ate-70-de-desconto-319456",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Modelador de cabelo - conjunto",
+          "price": 12.0,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-saldos-de-abertura-promocoes-de-4-a-10-de-janeiro-ate-70-de-desconto-319456",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Modelador de cabelo - único",
+          "price": 10.0,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-saldos-de-abertura-promocoes-de-4-a-10-de-janeiro-ate-70-de-desconto-319456",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Rolos de cabelo",
+          "price": 8.0,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-saldos-de-abertura-promocoes-de-4-a-10-de-janeiro-ate-70-de-desconto-319456",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Aspirador manual sem fios",
+          "price": 10.0,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-saldos-de-abertura-promocoes-de-4-a-10-de-janeiro-ate-70-de-desconto-319456",
+          "verified_by_retailer": false
+        }
+      ],
+      "source": "Blog 200%",
+      "verification": "Fonte independente; confirmar na loja"
+    },
+    {
+      "id": "ea83b44a6aa69a",
+      "store": "Lidl",
+      "title": "Antevisão Folheto LIDL Bazar Oportunidades Promoções de 2 a 7 de janeiro: Esmara e PARKSIDE",
+      "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-oportunidades-promocoes-de-2-a-7-de-janeiro-esmara-e-parkside-319443",
+      "valid_from": "2027-01-02",
+      "valid_until": "2027-01-07",
+      "region": "Não especificado",
+      "offers": [
+        {
+          "product": "Projetor LED PARKSIDE",
+          "price": 7.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-oportunidades-promocoes-de-2-a-7-de-janeiro-esmara-e-parkside-319443",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Conjunto de lonas de proteção 1 × 10 m",
+          "price": 6.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-oportunidades-promocoes-de-2-a-7-de-janeiro-esmara-e-parkside-319443",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Pincéis planos - 5 peças",
+          "price": 2.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-oportunidades-promocoes-de-2-a-7-de-janeiro-esmara-e-parkside-319443",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Conjunto de x-atos - 33 peças",
+          "price": 2.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-oportunidades-promocoes-de-2-a-7-de-janeiro-esmara-e-parkside-319443",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Conjunto de transporte de móveis - 14 peças",
+          "price": 7.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-oportunidades-promocoes-de-2-a-7-de-janeiro-esmara-e-parkside-319443",
+          "verified_by_retailer": false
+        }
+      ],
+      "source": "Blog 200%",
+      "verification": "Fonte independente; confirmar na loja"
+    },
+    {
+      "id": "ba2c4cbf459586",
+      "store": "Continente",
+      "title": "CONTINENTE Caça Produtos: Sombras MYLABEL, Velas Ambientadoras e Congelados de 29 dezembro a 18 janeiro",
+      "source_url": "https://blog200porcento.com/continente-caca-produtos-sombras-mylabel-velas-ambientadoras-e-congelados-de-29-dezembro-a-18-janeiro-319454",
+      "valid_from": "2026-12-29",
+      "valid_until": "2027-01-18",
+      "region": "Não especificado",
+      "offers": [
+        {
+          "product": "Spray tira-gorduras Power+ 4 em 1 Continente - 500 ml",
+          "price": 2.19,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/continente-caca-produtos-sombras-mylabel-velas-ambientadoras-e-congelados-de-29-dezembro-a-18-janeiro-319454",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Rolinhos de salsicha e queijo Continente - 4 unidades",
+          "price": 3.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/continente-caca-produtos-sombras-mylabel-velas-ambientadoras-e-congelados-de-29-dezembro-a-18-janeiro-319454",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Tenders de frango Continente - 500 g",
+          "price": 4.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/continente-caca-produtos-sombras-mylabel-velas-ambientadoras-e-congelados-de-29-dezembro-a-18-janeiro-319454",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Ambientador vela Colónia Continente - 300 g",
+          "price": 5.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/continente-caca-produtos-sombras-mylabel-velas-ambientadoras-e-congelados-de-29-dezembro-a-18-janeiro-319454",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Ambientador vela Coco Continente - 300 g",
+          "price": 5.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/continente-caca-produtos-sombras-mylabel-velas-ambientadoras-e-congelados-de-29-dezembro-a-18-janeiro-319454",
+          "verified_by_retailer": false
+        }
+      ],
+      "source": "Blog 200%",
+      "verification": "Fonte independente; confirmar na loja"
+    },
+    {
+      "id": "3e3b9837830e2c",
+      "store": "Lidl",
+      "title": "Antevisão Folheto LIDL Ultimate Speed Promoções de 28 de dezembro a 3 de janeiro: acessórios e manutenção automóvel",
+      "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-ultimate-speed-promocoes-de-28-de-dezembro-a-3-de-janeiro-acessorios-e-manutencao-automovel-319436",
+      "valid_from": "2026-12-28",
+      "valid_until": "2027-01-03",
+      "region": "Não especificado",
+      "offers": [
+        {
+          "product": "A campanha destaca ainda o compressor portátil Ultimate Speed de 150 PSI com bateria integrada por",
+          "price": 29.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-ultimate-speed-promocoes-de-28-de-dezembro-a-3-de-janeiro-acessorios-e-manutencao-automovel-319436",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Carregador de bateria Ultimate Speed para carro e motociclo: desde",
+          "price": 12.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-ultimate-speed-promocoes-de-28-de-dezembro-a-3-de-janeiro-acessorios-e-manutencao-automovel-319436",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Aparelho de diagnóstico de bateria Ultimate Speed",
+          "price": 39.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-ultimate-speed-promocoes-de-28-de-dezembro-a-3-de-janeiro-acessorios-e-manutencao-automovel-319436",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Compressor portátil Ultimate Speed de 150 PSI com bateria integrada",
+          "price": 29.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-ultimate-speed-promocoes-de-28-de-dezembro-a-3-de-janeiro-acessorios-e-manutencao-automovel-319436",
+          "verified_by_retailer": false
+        }
+      ],
+      "source": "Blog 200%",
+      "verification": "Fonte independente; confirmar na loja"
+    },
+    {
+      "id": "cf885c32eee4d4",
+      "store": "Lidl",
+      "title": "Antevisão Folheto LIDL Casa e Decoração Promoções de 28 de dezembro a 3 de janeiro: iluminação, organização e cuidado do lar",
+      "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-casa-e-decoracao-promocoes-de-28-de-dezembro-a-3-de-janeiro-iluminacao-organizacao-e-cuidado-do-lar-319433",
+      "valid_from": "2026-12-28",
+      "valid_until": "2027-01-03",
+      "region": "Não especificado",
+      "offers": [
+        {
+          "product": "Para arrumar o vestuário, destaca-se o suporte para cabides Livarno por",
+          "price": 14.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-casa-e-decoracao-promocoes-de-28-de-dezembro-a-3-de-janeiro-iluminacao-organizacao-e-cuidado-do-lar-319433",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Suporte para cabides Livarno",
+          "price": 14.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-casa-e-decoracao-promocoes-de-28-de-dezembro-a-3-de-janeiro-iluminacao-organizacao-e-cuidado-do-lar-319433",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Candeeiro LED Livarno",
+          "price": 49.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-casa-e-decoracao-promocoes-de-28-de-dezembro-a-3-de-janeiro-iluminacao-organizacao-e-cuidado-do-lar-319433",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Painel de iluminação LED regulável Livarno",
+          "price": 24.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-casa-e-decoracao-promocoes-de-28-de-dezembro-a-3-de-janeiro-iluminacao-organizacao-e-cuidado-do-lar-319433",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Painel de iluminação LED 20 W Livarno",
+          "price": 14.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-casa-e-decoracao-promocoes-de-28-de-dezembro-a-3-de-janeiro-iluminacao-organizacao-e-cuidado-do-lar-319433",
+          "verified_by_retailer": false
+        }
+      ],
+      "source": "Blog 200%",
+      "verification": "Fonte independente; confirmar na loja"
+    },
+    {
+      "id": "0fbcb443611e36",
+      "store": "Pingo Doce",
+      "title": "Antevisão Folheto PINGO DOCE Lojas Pequenas Promoções de 28 de dezembro a 4 de janeiro: camarão, frutos secos e snacks",
+      "source_url": "https://blog200porcento.com/antevisao-folheto-pingo-doce-lojas-pequenas-promocoes-de-28-de-dezembro-a-4-de-janeiro-camarao-frutos-secos-e-snacks-319440",
+      "valid_from": "2026-12-28",
+      "valid_until": "2027-01-04",
+      "region": "Lojas pequenas",
+      "offers": [
+        {
+          "product": "Miolo de camarão gigante Pescanova",
+          "price": 6.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-pingo-doce-lojas-pequenas-promocoes-de-28-de-dezembro-a-4-de-janeiro-camarao-frutos-secos-e-snacks-319440",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Batatas fritas gourmet Lay's - 170 g",
+          "price": 1.69,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-pingo-doce-lojas-pequenas-promocoes-de-28-de-dezembro-a-4-de-janeiro-camarao-frutos-secos-e-snacks-319440",
+          "verified_by_retailer": false
+        }
+      ],
+      "source": "Blog 200%",
+      "verification": "Fonte independente; confirmar na loja"
+    },
+    {
+      "id": "a061bbd9e9de53",
+      "store": "Continente",
+      "title": "Antevisão Folheto CONTINENTE Açores Promoções de 26 a 31 de dezembro: camarão e snacks",
+      "source_url": "https://blog200porcento.com/antevisao-folheto-continente-acores-promocoes-de-26-a-31-de-dezembro-camarao-e-snacks-319427",
+      "valid_from": "2026-12-26",
+      "valid_until": "2026-12-31",
+      "region": "Açores",
+      "offers": [
+        {
+          "product": "Camarão cozido 40/60",
+          "price": 8.94,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-continente-acores-promocoes-de-26-a-31-de-dezembro-camarao-e-snacks-319427",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Camarão 20/30 congelado",
+          "price": 7.68,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-continente-acores-promocoes-de-26-a-31-de-dezembro-camarao-e-snacks-319427",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Uva passa sem grainha Continente",
+          "price": 1.49,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-continente-acores-promocoes-de-26-a-31-de-dezembro-camarao-e-snacks-319427",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Espumante Raposeira - garrafa de 75 cl",
+          "price": 6.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-continente-acores-promocoes-de-26-a-31-de-dezembro-camarao-e-snacks-319427",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Snack Tex Mex Doritos - embalagem de 120 g",
+          "price": 1.29,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-continente-acores-promocoes-de-26-a-31-de-dezembro-camarao-e-snacks-319427",
+          "verified_by_retailer": false
+        }
+      ],
+      "source": "Blog 200%",
+      "verification": "Fonte independente; confirmar na loja"
+    },
+    {
+      "id": "00661852b6ebd1",
+      "store": "Continente",
+      "title": "Antevisão Folheto CONTINENTE Bazarão Promoções de 26 a 31 dezembro",
+      "source_url": "https://blog200porcento.com/antevisao-folheto-continente-bazarao-promocoes-de-26-a-31-dezembro-319426",
+      "valid_from": "2026-12-26",
+      "valid_until": "2026-12-31",
+      "region": "Não especificado",
+      "offers": [
+        {
+          "product": "A campanha inclui ainda o guarda-chuva por",
+          "price": 4.49,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-continente-bazarao-promocoes-de-26-a-31-dezembro-319426",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Guarda-chuva",
+          "price": 4.49,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-continente-bazarao-promocoes-de-26-a-31-dezembro-319426",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Ferro de engomar",
+          "price": 19.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-continente-bazarao-promocoes-de-26-a-31-dezembro-319426",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Aquecedor portátil",
+          "price": 12.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-continente-bazarao-promocoes-de-26-a-31-dezembro-319426",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Desumidificador com capacidade de 400 ml",
+          "price": 24.49,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-continente-bazarao-promocoes-de-26-a-31-dezembro-319426",
+          "verified_by_retailer": false
+        }
+      ],
+      "source": "Blog 200%",
+      "verification": "Fonte independente; confirmar na loja"
+    },
     {
       "id": "916df6694ab507",
       "store": "Lidl",
@@ -531,18 +1000,6 @@
       "verification": "Fonte independente; confirmar na loja"
     },
     {
-      "id": "c33dd45da396fa",
-      "store": "Pingo Doce",
-      "title": "Antevisão Folheto PINGO DOCE Cabazes de Natal Promoções de 3 novembro a 30 dezembro",
-      "source_url": "https://blog200porcento.com/antevisao-folheto-pingo-doce-cabazes-de-natal-promocoes-de-3-novembro-a-30-dezembro-318626",
-      "valid_from": "2026-11-03",
-      "valid_until": "2026-12-30",
-      "region": "Não especificado",
-      "offers": [],
-      "source": "Blog 200%",
-      "verification": "Fonte independente; confirmar na loja"
-    },
-    {
       "id": "d4f4eb247ffbb4",
       "store": "Continente",
       "title": "Antevisão Folheto CONTINENTE Encomendas de Natal Promoções de 27 outubro a 31 dezembro",
@@ -553,138 +1010,8 @@
       "offers": [],
       "source": "Blog 200%",
       "verification": "Fonte independente; confirmar na loja"
-    },
-    {
-      "id": "687002f752d4ed",
-      "store": "ALDI",
-      "title": "Antevisão Folheto ALDI Bazar - 6 a 10 janeiro: Home Creation, Ferrex, Ambiano e Casalux",
-      "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
-      "valid_from": "2027-01-06",
-      "valid_until": "2027-01-10",
-      "region": "Não especificado",
-      "offers": [
-        {
-          "product": "Nas ferramentas, destaca-se o conjunto de brocas e pontas Ferrex de 204 peças por",
-          "price": 19.99,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
-          "verified_by_retailer": false
-        },
-        {
-          "product": "Almofada decorativa Home Creation",
-          "price": 6.99,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
-          "verified_by_retailer": false
-        },
-        {
-          "product": "Manta poncho Home Creation",
-          "price": 9.99,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
-          "verified_by_retailer": false
-        },
-        {
-          "product": "Conjunto de brocas e pontas Ferrex - 204 peças",
-          "price": 19.99,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
-          "verified_by_retailer": false
-        },
-        {
-          "product": "Aquecedor cerâmico design Ambiano",
-          "price": 14.99,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
-          "verified_by_retailer": false
-        },
-        {
-          "product": "Sortido de lâmpadas LED Casalux: desde",
-          "price": 1.99,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
-          "verified_by_retailer": false
-        },
-        {
-          "product": "Conjunto de 3 lâmpadas de filamento LED Casalux",
-          "price": 2.99,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
-          "verified_by_retailer": false
-        },
-        {
-          "product": "Tubos LED Casalux",
-          "price": 3.99,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
-          "verified_by_retailer": false
-        }
-      ],
-      "source": "Blog 200%",
-      "verification": "Fonte independente; confirmar na loja"
-    },
-    {
-      "id": "ea83b44a6aa69a",
-      "store": "Lidl",
-      "title": "Antevisão Folheto LIDL Bazar Oportunidades Promoções de 2 a 7 de janeiro: Esmara e PARKSIDE",
-      "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-oportunidades-promocoes-de-2-a-7-de-janeiro-esmara-e-parkside-319443",
-      "valid_from": "2027-01-02",
-      "valid_until": "2027-01-07",
-      "region": "Não especificado",
-      "offers": [
-        {
-          "product": "Projetor LED PARKSIDE",
-          "price": 7.99,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-oportunidades-promocoes-de-2-a-7-de-janeiro-esmara-e-parkside-319443",
-          "verified_by_retailer": false
-        },
-        {
-          "product": "Conjunto de lonas de proteção 1 × 10 m",
-          "price": 6.99,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-oportunidades-promocoes-de-2-a-7-de-janeiro-esmara-e-parkside-319443",
-          "verified_by_retailer": false
-        },
-        {
-          "product": "Pincéis planos - 5 peças",
-          "price": 2.99,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-oportunidades-promocoes-de-2-a-7-de-janeiro-esmara-e-parkside-319443",
-          "verified_by_retailer": false
-        },
-        {
-          "product": "Conjunto de x-atos - 33 peças",
-          "price": 2.99,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-oportunidades-promocoes-de-2-a-7-de-janeiro-esmara-e-parkside-319443",
-          "verified_by_retailer": false
-        },
-        {
-          "product": "Conjunto de transporte de móveis - 14 peças",
-          "price": 7.99,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-oportunidades-promocoes-de-2-a-7-de-janeiro-esmara-e-parkside-319443",
-          "verified_by_retailer": false
-        }
-      ],
-      "source": "Blog 200%",
-      "verification": "Fonte independente; confirmar na loja"
     }
   ],
-  "checked_posts": 100,
+  "checked_posts": 16,
   "errors": []
 }
