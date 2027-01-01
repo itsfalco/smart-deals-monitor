@@ -1,7 +1,60 @@
 {
-  "updated_at": "2026-12-31T07:18:32.108522+00:00",
+  "updated_at": "2027-01-01T07:20:07.107133+00:00",
   "source": "Blog 200%",
   "campaigns": [
+    {
+      "id": "ba2c4cbf459586",
+      "store": "Continente",
+      "title": "CONTINENTE Caça Produtos: Sombras MYLABEL, Velas Ambientadoras e Congelados de 29 dezembro a 18 janeiro",
+      "source_url": "https://blog200porcento.com/continente-caca-produtos-sombras-mylabel-velas-ambientadoras-e-congelados-de-29-dezembro-a-18-janeiro-319454",
+      "valid_from": "2027-12-29",
+      "valid_until": "2028-01-18",
+      "region": "Não especificado",
+      "offers": [
+        {
+          "product": "Spray tira-gorduras Power+ 4 em 1 Continente - 500 ml",
+          "price": 2.19,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/continente-caca-produtos-sombras-mylabel-velas-ambientadoras-e-congelados-de-29-dezembro-a-18-janeiro-319454",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Rolinhos de salsicha e queijo Continente - 4 unidades",
+          "price": 3.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/continente-caca-produtos-sombras-mylabel-velas-ambientadoras-e-congelados-de-29-dezembro-a-18-janeiro-319454",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Tenders de frango Continente - 500 g",
+          "price": 4.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/continente-caca-produtos-sombras-mylabel-velas-ambientadoras-e-congelados-de-29-dezembro-a-18-janeiro-319454",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Ambientador vela Colónia Continente - 300 g",
+          "price": 5.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/continente-caca-produtos-sombras-mylabel-velas-ambientadoras-e-congelados-de-29-dezembro-a-18-janeiro-319454",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Ambientador vela Coco Continente - 300 g",
+          "price": 5.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/continente-caca-produtos-sombras-mylabel-velas-ambientadoras-e-congelados-de-29-dezembro-a-18-janeiro-319454",
+          "verified_by_retailer": false
+        }
+      ],
+      "source": "Blog 200%",
+      "verification": "Fonte independente; confirmar na loja"
+    },
     {
       "id": "687002f752d4ed",
       "store": "ALDI",
@@ -80,6 +133,202 @@
       "verification": "Fonte independente; confirmar na loja"
     },
     {
+      "id": "ed26f5ac3d5fc6",
+      "store": "Pingo Doce",
+      "title": "Antevisão Folheto PINGO DOCE Promoções de 5 a 11 janeiro",
+      "source_url": "https://blog200porcento.com/antevisao-folheto-pingo-doce-promocoes-em-fraldas-e-mercearia-de-5-a-11-janeiro-319466",
+      "valid_from": "2027-01-05",
+      "valid_until": "2027-01-11",
+      "region": "Não especificado",
+      "offers": [
+        {
+          "product": "Detergente líquido Skip Active Clean,76 doses",
+          "price": 12.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-pingo-doce-promocoes-em-fraldas-e-mercearia-de-5-a-11-janeiro-319466",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Fraldas Sensitive Dodot T4 Emb.70 unid.",
+          "price": 17.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-pingo-doce-promocoes-em-fraldas-e-mercearia-de-5-a-11-janeiro-319466",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Bifanas/Rojões/Picada Porco a granel",
+          "price": 4.49,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-pingo-doce-promocoes-em-fraldas-e-mercearia-de-5-a-11-janeiro-319466",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Queijo Flamengo Campainha Fatias Pack 2x200g",
+          "price": 3.44,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-pingo-doce-promocoes-em-fraldas-e-mercearia-de-5-a-11-janeiro-319466",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Bolo-Rei Pingo Doce Versailles 900g",
+          "price": 9.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-pingo-doce-promocoes-em-fraldas-e-mercearia-de-5-a-11-janeiro-319466",
+          "verified_by_retailer": false
+        }
+      ],
+      "source": "Blog 200%",
+      "verification": "Fonte independente; confirmar na loja"
+    },
+    {
+      "id": "62002fdbdd7886",
+      "store": "Lidl",
+      "title": "Antevisão Folheto LIDL Saldos -50% em artigos selecionados de 4 a 24 janeiro",
+      "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-saldos-50-em-artigos-selecionados-de-4-a-24-janeiro-319473",
+      "valid_from": "2027-01-04",
+      "valid_until": "2027-01-24",
+      "region": "Não especificado",
+      "offers": [
+        {
+          "product": "Calças Chino Esmara Men para Homem",
+          "price": 5.98,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-saldos-50-em-artigos-selecionados-de-4-a-24-janeiro-319473",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Ferro de Engomar com Caldeira Tefal",
+          "price": 49.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-saldos-50-em-artigos-selecionados-de-4-a-24-janeiro-319473",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Meias Desportivas Crivit (2 pares)",
+          "price": 2.48,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-saldos-50-em-artigos-selecionados-de-4-a-24-janeiro-319473",
+          "verified_by_retailer": false
+        }
+      ],
+      "source": "Blog 200%",
+      "verification": "Fonte independente; confirmar na loja"
+    },
+    {
+      "id": "bdff77e7019908",
+      "store": "Lidl",
+      "title": "Antevisão Folheto LIDL Bazar Desporto, Criança e Ferramentas Parkside de 4 a 14 janeiro",
+      "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-desporto-crianca-e-ferramentas-parkside-de-4-a-14-janeiro-319475",
+      "valid_from": "2027-01-04",
+      "valid_until": "2027-01-14",
+      "region": "Não especificado",
+      "offers": [
+        {
+          "product": "Camisola Desportiva Térmica Senhora Crivit",
+          "price": 8.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-desporto-crianca-e-ferramentas-parkside-de-4-a-14-janeiro-319475",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Ténis Corrida Impermeável Homem Crivit",
+          "price": 16.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-desporto-crianca-e-ferramentas-parkside-de-4-a-14-janeiro-319475",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Puzzle Harry Potter Schmidt Spiele, 1000 peças",
+          "price": 8.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-desporto-crianca-e-ferramentas-parkside-de-4-a-14-janeiro-319475",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Crivit Meias Desportivas (2 pares)",
+          "price": 2.48,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-desporto-crianca-e-ferramentas-parkside-de-4-a-14-janeiro-319475",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Pijama Criança Esmara Kids Tam.122-152 cm",
+          "price": 6.29,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-desporto-crianca-e-ferramentas-parkside-de-4-a-14-janeiro-319475",
+          "verified_by_retailer": false
+        }
+      ],
+      "source": "Blog 200%",
+      "verification": "Fonte independente; confirmar na loja"
+    },
+    {
+      "id": "e833cc3c4edf62",
+      "store": "Lidl",
+      "title": "Antevisão Folheto LIDL IVA 0% em produtos selecionados de 4 a 17 janeiro",
+      "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-iva-0-em-produtos-selecionados-de-4-a-17-janeiro-319470",
+      "valid_from": "2027-01-04",
+      "valid_until": "2027-01-17",
+      "region": "Não especificado",
+      "offers": [
+        {
+          "product": "Laranja Citrinos do Algarve IGP kg",
+          "price": 1.55,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-iva-0-em-produtos-selecionados-de-4-a-17-janeiro-319470",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Costeleta Lombo de Porco Embalagem Familiar 1 kg",
+          "price": 4.69,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-iva-0-em-produtos-selecionados-de-4-a-17-janeiro-319470",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Lombos de Salmão sem Pele 250 g",
+          "price": 5.06,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-iva-0-em-produtos-selecionados-de-4-a-17-janeiro-319470",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Campo Largo Arroz Basmati Emb. 1 kg",
+          "price": 1.77,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-iva-0-em-produtos-selecionados-de-4-a-17-janeiro-319470",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Wafers Recheadas Creme Avelã Leite Sondey Emb. 250 g:",
+          "price": 1.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-iva-0-em-produtos-selecionados-de-4-a-17-janeiro-319470",
+          "verified_by_retailer": false
+        }
+      ],
+      "source": "Blog 200%",
+      "verification": "Fonte independente; confirmar na loja"
+    },
+    {
       "id": "011f12b173dfb0",
       "store": "ALDI",
       "title": "Antevisão Folheto ALDI Saldos de Abertura Promoções de 4 a 10 de janeiro: até 70% de desconto",
@@ -133,6 +382,112 @@
       "verification": "Fonte independente; confirmar na loja"
     },
     {
+      "id": "f10cda9601b7d4",
+      "store": "Continente",
+      "title": "Antevisão Folheto CONTINENTE Promoções Limpeza do Lar 2 a 17 janeiro 2027: detergentes, amaciadores e ambientadores",
+      "source_url": "https://blog200porcento.com/antevisao-folheto-continente-promocoes-limpeza-do-lar-2-a-17-janeiro-2027-detergentes-amaciadores-e-ambientadores-319465",
+      "valid_from": "2027-01-02",
+      "valid_until": "2027-01-17",
+      "region": "Não especificado",
+      "offers": [
+        {
+          "product": "Detergente líquido Skip ciclos curtos (37 doses)",
+          "price": 7.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-continente-promocoes-limpeza-do-lar-2-a-17-janeiro-2027-detergentes-amaciadores-e-ambientadores-319465",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Pastilhas Finish Diamond Ultimate Powerball (40 doses)",
+          "price": 12.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-continente-promocoes-limpeza-do-lar-2-a-17-janeiro-2027-detergentes-amaciadores-e-ambientadores-319465",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Spray limpa tudo CIF flor lótus sais minerais (280 ml)",
+          "price": 3.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-continente-promocoes-limpeza-do-lar-2-a-17-janeiro-2027-detergentes-amaciadores-e-ambientadores-319465",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Amaciador Lenor Alpine Fresh/Tropical Fresh (50 doses)",
+          "price": 5.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-continente-promocoes-limpeza-do-lar-2-a-17-janeiro-2027-detergentes-amaciadores-e-ambientadores-319465",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Bloco sanitário Winter Turquoise Bref (4 unid.)",
+          "price": 5.69,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-continente-promocoes-limpeza-do-lar-2-a-17-janeiro-2027-detergentes-amaciadores-e-ambientadores-319465",
+          "verified_by_retailer": false
+        }
+      ],
+      "source": "Blog 200%",
+      "verification": "Fonte independente; confirmar na loja"
+    },
+    {
+      "id": "736462790fdbd9",
+      "store": "Continente",
+      "title": "Antevisão Campanha CONTINENTE Maratona da Poupança 1 a 4 janeiro 2027: frescos, massas e azeite",
+      "source_url": "https://blog200porcento.com/antevisao-campanha-continente-maratona-da-poupanca-1-a-4-janeiro-2027-frescos-massas-e-azeite-319464",
+      "valid_from": "2027-01-01",
+      "valid_until": "2027-01-04",
+      "region": "Não especificado",
+      "offers": [
+        {
+          "product": "Bacalhau Crescido Noruega salgado seco inteiro",
+          "price": 19.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-campanha-continente-maratona-da-poupanca-1-a-4-janeiro-2027-frescos-massas-e-azeite-319464",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Camarão cozido (30/50) Continente Universo",
+          "price": 9.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-campanha-continente-maratona-da-poupanca-1-a-4-janeiro-2027-frescos-massas-e-azeite-319464",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Perna de peru balcão atendimento Continente",
+          "price": 4.49,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-campanha-continente-maratona-da-poupanca-1-a-4-janeiro-2027-frescos-massas-e-azeite-319464",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Cenoura embalagem aprox.1 kg Continente",
+          "price": 0.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-campanha-continente-maratona-da-poupanca-1-a-4-janeiro-2027-frescos-massas-e-azeite-319464",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Miniclementina embalagem aprox.500 g Continente",
+          "price": 1.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-campanha-continente-maratona-da-poupanca-1-a-4-janeiro-2027-frescos-massas-e-azeite-319464",
+          "verified_by_retailer": false
+        }
+      ],
+      "source": "Blog 200%",
+      "verification": "Fonte independente; confirmar na loja"
+    },
+    {
       "id": "ea83b44a6aa69a",
       "store": "Lidl",
       "title": "Antevisão Folheto LIDL Bazar Oportunidades Promoções de 2 a 7 de janeiro: Esmara e PARKSIDE",
@@ -179,59 +534,6 @@
           "currency": "EUR",
           "price_type": "reported_highlight",
           "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-oportunidades-promocoes-de-2-a-7-de-janeiro-esmara-e-parkside-319443",
-          "verified_by_retailer": false
-        }
-      ],
-      "source": "Blog 200%",
-      "verification": "Fonte independente; confirmar na loja"
-    },
-    {
-      "id": "ba2c4cbf459586",
-      "store": "Continente",
-      "title": "CONTINENTE Caça Produtos: Sombras MYLABEL, Velas Ambientadoras e Congelados de 29 dezembro a 18 janeiro",
-      "source_url": "https://blog200porcento.com/continente-caca-produtos-sombras-mylabel-velas-ambientadoras-e-congelados-de-29-dezembro-a-18-janeiro-319454",
-      "valid_from": "2026-12-29",
-      "valid_until": "2027-01-18",
-      "region": "Não especificado",
-      "offers": [
-        {
-          "product": "Spray tira-gorduras Power+ 4 em 1 Continente - 500 ml",
-          "price": 2.19,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/continente-caca-produtos-sombras-mylabel-velas-ambientadoras-e-congelados-de-29-dezembro-a-18-janeiro-319454",
-          "verified_by_retailer": false
-        },
-        {
-          "product": "Rolinhos de salsicha e queijo Continente - 4 unidades",
-          "price": 3.99,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/continente-caca-produtos-sombras-mylabel-velas-ambientadoras-e-congelados-de-29-dezembro-a-18-janeiro-319454",
-          "verified_by_retailer": false
-        },
-        {
-          "product": "Tenders de frango Continente - 500 g",
-          "price": 4.99,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/continente-caca-produtos-sombras-mylabel-velas-ambientadoras-e-congelados-de-29-dezembro-a-18-janeiro-319454",
-          "verified_by_retailer": false
-        },
-        {
-          "product": "Ambientador vela Colónia Continente - 300 g",
-          "price": 5.99,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/continente-caca-produtos-sombras-mylabel-velas-ambientadoras-e-congelados-de-29-dezembro-a-18-janeiro-319454",
-          "verified_by_retailer": false
-        },
-        {
-          "product": "Ambientador vela Coco Continente - 300 g",
-          "price": 5.99,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/continente-caca-produtos-sombras-mylabel-velas-ambientadoras-e-congelados-de-29-dezembro-a-18-janeiro-319454",
           "verified_by_retailer": false
         }
       ],
@@ -366,157 +668,6 @@
       "verification": "Fonte independente; confirmar na loja"
     },
     {
-      "id": "a061bbd9e9de53",
-      "store": "Continente",
-      "title": "Antevisão Folheto CONTINENTE Açores Promoções de 26 a 31 de dezembro: camarão e snacks",
-      "source_url": "https://blog200porcento.com/antevisao-folheto-continente-acores-promocoes-de-26-a-31-de-dezembro-camarao-e-snacks-319427",
-      "valid_from": "2026-12-26",
-      "valid_until": "2026-12-31",
-      "region": "Açores",
-      "offers": [
-        {
-          "product": "Camarão cozido 40/60",
-          "price": 8.94,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-continente-acores-promocoes-de-26-a-31-de-dezembro-camarao-e-snacks-319427",
-          "verified_by_retailer": false
-        },
-        {
-          "product": "Camarão 20/30 congelado",
-          "price": 7.68,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-continente-acores-promocoes-de-26-a-31-de-dezembro-camarao-e-snacks-319427",
-          "verified_by_retailer": false
-        },
-        {
-          "product": "Uva passa sem grainha Continente",
-          "price": 1.49,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-continente-acores-promocoes-de-26-a-31-de-dezembro-camarao-e-snacks-319427",
-          "verified_by_retailer": false
-        },
-        {
-          "product": "Espumante Raposeira - garrafa de 75 cl",
-          "price": 6.99,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-continente-acores-promocoes-de-26-a-31-de-dezembro-camarao-e-snacks-319427",
-          "verified_by_retailer": false
-        },
-        {
-          "product": "Snack Tex Mex Doritos - embalagem de 120 g",
-          "price": 1.29,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-continente-acores-promocoes-de-26-a-31-de-dezembro-camarao-e-snacks-319427",
-          "verified_by_retailer": false
-        }
-      ],
-      "source": "Blog 200%",
-      "verification": "Fonte independente; confirmar na loja"
-    },
-    {
-      "id": "00661852b6ebd1",
-      "store": "Continente",
-      "title": "Antevisão Folheto CONTINENTE Bazarão Promoções de 26 a 31 dezembro",
-      "source_url": "https://blog200porcento.com/antevisao-folheto-continente-bazarao-promocoes-de-26-a-31-dezembro-319426",
-      "valid_from": "2026-12-26",
-      "valid_until": "2026-12-31",
-      "region": "Não especificado",
-      "offers": [
-        {
-          "product": "A campanha inclui ainda o guarda-chuva por",
-          "price": 4.49,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-continente-bazarao-promocoes-de-26-a-31-dezembro-319426",
-          "verified_by_retailer": false
-        },
-        {
-          "product": "Guarda-chuva",
-          "price": 4.49,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-continente-bazarao-promocoes-de-26-a-31-dezembro-319426",
-          "verified_by_retailer": false
-        },
-        {
-          "product": "Ferro de engomar",
-          "price": 19.99,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-continente-bazarao-promocoes-de-26-a-31-dezembro-319426",
-          "verified_by_retailer": false
-        },
-        {
-          "product": "Aquecedor portátil",
-          "price": 12.99,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-continente-bazarao-promocoes-de-26-a-31-dezembro-319426",
-          "verified_by_retailer": false
-        },
-        {
-          "product": "Desumidificador com capacidade de 400 ml",
-          "price": 24.49,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-continente-bazarao-promocoes-de-26-a-31-dezembro-319426",
-          "verified_by_retailer": false
-        }
-      ],
-      "source": "Blog 200%",
-      "verification": "Fonte independente; confirmar na loja"
-    },
-    {
-      "id": "916df6694ab507",
-      "store": "Lidl",
-      "title": "Antevisão Folheto LIDL Bazar - 26 a 31 dezembro: Passagem de Ano, vestuário e ferramentas",
-      "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-26-a-31-dezembro-passagem-de-ano-vestuario-e-ferramentas-319332",
-      "valid_from": "2026-12-26",
-      "valid_until": "2026-12-31",
-      "region": "Não especificado",
-      "offers": [
-        {
-          "product": "Microfone para Karaoke sem Fios SilverCrest",
-          "price": 16.99,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-26-a-31-dezembro-passagem-de-ano-vestuario-e-ferramentas-319332",
-          "verified_by_retailer": false
-        },
-        {
-          "product": "Acessórios Passagem de Ano Livarno",
-          "price": 0.99,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-26-a-31-dezembro-passagem-de-ano-vestuario-e-ferramentas-319332",
-          "verified_by_retailer": false
-        },
-        {
-          "product": "Acessórios Passagem de Ano Livarno",
-          "price": 1.48,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-26-a-31-dezembro-passagem-de-ano-vestuario-e-ferramentas-319332",
-          "verified_by_retailer": false
-        },
-        {
-          "product": "Artigos Luminosos para Festas: até -13%",
-          "price": 1.99,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-26-a-31-dezembro-passagem-de-ano-vestuario-e-ferramentas-319332",
-          "verified_by_retailer": false
-        }
-      ],
-      "source": "Blog 200%",
-      "verification": "Fonte independente; confirmar na loja"
-    },
-    {
       "id": "6ba6375e846ccc",
       "store": "Pingo Doce",
       "title": "Antevisão Folheto PINGO DOCE Açores Natal e Ano Novo - 22 de dezembro a 6 de janeiro: frescos, carne e marisco",
@@ -608,165 +759,6 @@
           "currency": "EUR",
           "price_type": "reported_highlight",
           "source_url": "https://blog200porcento.com/antevisao-folheto-pingo-doce-bazar-acores-de-22-de-dezembro-a-6-de-janeiro-mantas-brinquedos-e-artigos-para-a-passagem-de-ano-319364",
-          "verified_by_retailer": false
-        }
-      ],
-      "source": "Blog 200%",
-      "verification": "Fonte independente; confirmar na loja"
-    },
-    {
-      "id": "72069d3901c2d7",
-      "store": "Lidl",
-      "title": "Folheto LIDL Parkside de 21 a 31 de dezembro: antevisão das ofertas de ferramentas, jardim e roupa de trabalho",
-      "source_url": "https://blog200porcento.com/folheto-lidl-parkside-de-21-a-31-de-dezembro-antevisao-das-ofertas-de-ferramentas-jardim-e-roupa-de-trabalho-319328",
-      "valid_from": "2026-12-21",
-      "valid_until": "2026-12-31",
-      "region": "Não especificado",
-      "offers": [
-        {
-          "product": "Jardineiras de Trabalho Forradas Parkside",
-          "price": 17.99,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/folheto-lidl-parkside-de-21-a-31-de-dezembro-antevisao-das-ofertas-de-ferramentas-jardim-e-roupa-de-trabalho-319328",
-          "verified_by_retailer": false
-        },
-        {
-          "product": "Calças de Trabalho Forradas Parkside",
-          "price": 15.99,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/folheto-lidl-parkside-de-21-a-31-de-dezembro-antevisao-das-ofertas-de-ferramentas-jardim-e-roupa-de-trabalho-319328",
-          "verified_by_retailer": false
-        },
-        {
-          "product": "Camisola Térmica com Fecho Parkside",
-          "price": 9.99,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/folheto-lidl-parkside-de-21-a-31-de-dezembro-antevisao-das-ofertas-de-ferramentas-jardim-e-roupa-de-trabalho-319328",
-          "verified_by_retailer": false
-        },
-        {
-          "product": "Camisola Térmica Parkside",
-          "price": 5.99,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/folheto-lidl-parkside-de-21-a-31-de-dezembro-antevisao-das-ofertas-de-ferramentas-jardim-e-roupa-de-trabalho-319328",
-          "verified_by_retailer": false
-        },
-        {
-          "product": "Boxers Caterpillar - 3 unid.",
-          "price": 9.99,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/folheto-lidl-parkside-de-21-a-31-de-dezembro-antevisao-das-ofertas-de-ferramentas-jardim-e-roupa-de-trabalho-319328",
-          "verified_by_retailer": false
-        },
-        {
-          "product": "Meias de Trabalho Caterpillar - 2 pares",
-          "price": 5.99,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/folheto-lidl-parkside-de-21-a-31-de-dezembro-antevisao-das-ofertas-de-ferramentas-jardim-e-roupa-de-trabalho-319328",
-          "verified_by_retailer": false
-        }
-      ],
-      "source": "Blog 200%",
-      "verification": "Fonte independente; confirmar na loja"
-    },
-    {
-      "id": "4bdd33f76066e6",
-      "store": "Lidl",
-      "title": "Antevisão Folheto LIDL Bazar: Máquina de Café, Torradeira SilverCrest de 21 a 31 de dezembro",
-      "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-maquina-de-cafe-torradeira-silvercrest-de-21-a-31-de-dezembro-319313",
-      "valid_from": "2026-12-21",
-      "valid_until": "2026-12-31",
-      "region": "Não especificado",
-      "offers": [
-        {
-          "product": "Máquina de Café Expresso SilverCrest - 1100 W",
-          "price": 58.49,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-maquina-de-cafe-torradeira-silvercrest-de-21-a-31-de-dezembro-319313",
-          "verified_by_retailer": false
-        },
-        {
-          "product": "Torradeira em Aço Inoxidável - regulador de seis níveis",
-          "price": 22.99,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-maquina-de-cafe-torradeira-silvercrest-de-21-a-31-de-dezembro-319313",
-          "verified_by_retailer": false
-        },
-        {
-          "product": "Conjunto de Copos Térmicos SilverCrest",
-          "price": 6.99,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-maquina-de-cafe-torradeira-silvercrest-de-21-a-31-de-dezembro-319313",
-          "verified_by_retailer": false
-        },
-        {
-          "product": "Frascos com Tampa Hermética - 2 unid.: a partir de",
-          "price": 7.99,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-maquina-de-cafe-torradeira-silvercrest-de-21-a-31-de-dezembro-319313",
-          "verified_by_retailer": false
-        }
-      ],
-      "source": "Blog 200%",
-      "verification": "Fonte independente; confirmar na loja"
-    },
-    {
-      "id": "27bfb19229cb94",
-      "store": "Lidl",
-      "title": "Antevisão Folheto LIDL Bazar (Edição Digital) - 21 a 31 dezembro: presentes de Natal SilverCrest e mais surpresas",
-      "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-edicao-digital-21-a-31-dezembro-presentes-de-natal-silvercrest-e-mais-surpresas-319327",
-      "valid_from": "2026-12-21",
-      "valid_until": "2026-12-31",
-      "region": "Não especificado",
-      "offers": [
-        {
-          "product": "Micro-ondas Branco SilverCrest - 700 W",
-          "price": 39.99,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-edicao-digital-21-a-31-dezembro-presentes-de-natal-silvercrest-e-mais-surpresas-319327",
-          "verified_by_retailer": false
-        },
-        {
-          "product": "Conjunto de Varinha Mágica SilverCrest - 600 W",
-          "price": 17.99,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-edicao-digital-21-a-31-dezembro-presentes-de-natal-silvercrest-e-mais-surpresas-319327",
-          "verified_by_retailer": false
-        },
-        {
-          "product": "Grelhador Elétrico SilverCrest - 2000 W com placas amovíveis",
-          "price": 44.99,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-edicao-digital-21-a-31-dezembro-presentes-de-natal-silvercrest-e-mais-surpresas-319327",
-          "verified_by_retailer": false
-        },
-        {
-          "product": "Grelhador Raclette SilverCrest com pedra quente",
-          "price": 29.99,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-edicao-digital-21-a-31-dezembro-presentes-de-natal-silvercrest-e-mais-surpresas-319327",
-          "verified_by_retailer": false
-        },
-        {
-          "product": "Rechaud SilverCrest com 4 cubas",
-          "price": 29.99,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-edicao-digital-21-a-31-dezembro-presentes-de-natal-silvercrest-e-mais-surpresas-319327",
           "verified_by_retailer": false
         }
       ],
@@ -952,30 +944,6 @@
       "verification": "Fonte independente; confirmar na loja"
     },
     {
-      "id": "1e94c1dfed9cb3",
-      "store": "Continente",
-      "title": "Antevisão Folheto CONTINENTE Beleza Passagem de Ano Promoções de 8 a 31 dezembro",
-      "source_url": "https://blog200porcento.com/antevisao-folheto-continente-beleza-passagem-de-ano-promocoes-de-8-a-31-dezembro-319161",
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-31",
-      "region": "Não especificado",
-      "offers": [],
-      "source": "Blog 200%",
-      "verification": "Fonte independente; confirmar na loja"
-    },
-    {
-      "id": "13275c33f18083",
-      "store": "Continente",
-      "title": "Antevisão Folheto CONTINENTE Beleza Fim de Ano Promoções de 8 a 31 dezembro - Edição Digital",
-      "source_url": "https://blog200porcento.com/antevisao-folheto-continente-beleza-fim-de-ano-promocoes-de-8-a-31-dezembro-edicao-digital-319175",
-      "valid_from": "2026-12-08",
-      "valid_until": "2026-12-31",
-      "region": "Não especificado",
-      "offers": [],
-      "source": "Blog 200%",
-      "verification": "Fonte independente; confirmar na loja"
-    },
-    {
       "id": "32a7f36ad40012",
       "store": "Pingo Doce",
       "title": "Antevisão Folheto PINGO DOCE Bem Estar Natal Promoções de 17 novembro a 4 janeiro",
@@ -994,18 +962,6 @@
       "source_url": "https://blog200porcento.com/antevisao-folheto-pingo-doce-bem-estar-inverno-promocoes-de-17-novembro-a-4-janeiro-318840",
       "valid_from": "2026-11-17",
       "valid_until": "2027-01-04",
-      "region": "Não especificado",
-      "offers": [],
-      "source": "Blog 200%",
-      "verification": "Fonte independente; confirmar na loja"
-    },
-    {
-      "id": "d4f4eb247ffbb4",
-      "store": "Continente",
-      "title": "Antevisão Folheto CONTINENTE Encomendas de Natal Promoções de 27 outubro a 31 dezembro",
-      "source_url": "https://blog200porcento.com/antevisao-folheto-continente-encomendas-de-natal-promocoes-de-27-outubro-a-31-dezembro-318553",
-      "valid_from": "2026-10-27",
-      "valid_until": "2026-12-31",
       "region": "Não especificado",
       "offers": [],
       "source": "Blog 200%",
