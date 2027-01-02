@@ -1,54 +1,54 @@
 {
-  "updated_at": "2027-01-01T07:20:07.107133+00:00",
+  "updated_at": "2027-01-02T07:01:53.971074+00:00",
   "source": "Blog 200%",
   "campaigns": [
     {
-      "id": "ba2c4cbf459586",
-      "store": "Continente",
-      "title": "CONTINENTE Caça Produtos: Sombras MYLABEL, Velas Ambientadoras e Congelados de 29 dezembro a 18 janeiro",
-      "source_url": "https://blog200porcento.com/continente-caca-produtos-sombras-mylabel-velas-ambientadoras-e-congelados-de-29-dezembro-a-18-janeiro-319454",
-      "valid_from": "2027-12-29",
-      "valid_until": "2028-01-18",
+      "id": "2de73e946c87af",
+      "store": "Lidl",
+      "title": "Antevisão Folheto LIDL Casa e Decoração Promoções Fim de Semana - 8 a 10 janeiro Iluminação e Cozinha",
+      "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-casa-e-decoracao-promocoes-fim-de-semana-8-a-10-janeiro-iluminacao-e-cozinha-319488",
+      "valid_from": "2027-01-08",
+      "valid_until": "2027-01-10",
       "region": "Não especificado",
       "offers": [
         {
-          "product": "Spray tira-gorduras Power+ 4 em 1 Continente - 500 ml",
-          "price": 2.19,
+          "product": "Lâmpada LED Quente Branco pack 3 unidades",
+          "price": 1.99,
           "currency": "EUR",
           "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/continente-caca-produtos-sombras-mylabel-velas-ambientadoras-e-congelados-de-29-dezembro-a-18-janeiro-319454",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-casa-e-decoracao-promocoes-fim-de-semana-8-a-10-janeiro-iluminacao-e-cozinha-319488",
           "verified_by_retailer": false
         },
         {
-          "product": "Rolinhos de salsicha e queijo Continente - 4 unidades",
-          "price": 3.99,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/continente-caca-produtos-sombras-mylabel-velas-ambientadoras-e-congelados-de-29-dezembro-a-18-janeiro-319454",
-          "verified_by_retailer": false
-        },
-        {
-          "product": "Tenders de frango Continente - 500 g",
+          "product": "LIVARNO Relógio Parede Termómetro/Higrómetro",
           "price": 4.99,
           "currency": "EUR",
           "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/continente-caca-produtos-sombras-mylabel-velas-ambientadoras-e-congelados-de-29-dezembro-a-18-janeiro-319454",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-casa-e-decoracao-promocoes-fim-de-semana-8-a-10-janeiro-iluminacao-e-cozinha-319488",
           "verified_by_retailer": false
         },
         {
-          "product": "Ambientador vela Colónia Continente - 300 g",
-          "price": 5.99,
+          "product": "Robô Sensores Limpeza Silvercrest",
+          "price": 79.99,
           "currency": "EUR",
           "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/continente-caca-produtos-sombras-mylabel-velas-ambientadoras-e-congelados-de-29-dezembro-a-18-janeiro-319454",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-casa-e-decoracao-promocoes-fim-de-semana-8-a-10-janeiro-iluminacao-e-cozinha-319488",
           "verified_by_retailer": false
         },
         {
-          "product": "Ambientador vela Coco Continente - 300 g",
-          "price": 5.99,
+          "product": "Frigideira Cerâmica ILAG Ø24 cm",
+          "price": 9.99,
           "currency": "EUR",
           "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/continente-caca-produtos-sombras-mylabel-velas-ambientadoras-e-congelados-de-29-dezembro-a-18-janeiro-319454",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-casa-e-decoracao-promocoes-fim-de-semana-8-a-10-janeiro-iluminacao-e-cozinha-319488",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Caixa Organizadora Frigorífico Silvercrest",
+          "price": 4.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-casa-e-decoracao-promocoes-fim-de-semana-8-a-10-janeiro-iluminacao-e-cozinha-319488",
           "verified_by_retailer": false
         }
       ],
@@ -56,76 +56,36 @@
       "verification": "Fonte independente; confirmar na loja"
     },
     {
-      "id": "687002f752d4ed",
-      "store": "ALDI",
-      "title": "Antevisão Folheto ALDI Bazar - 6 a 10 janeiro: Home Creation, Ferrex, Ambiano e Casalux",
-      "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
-      "valid_from": "2027-01-06",
-      "valid_until": "2027-01-10",
+      "id": "e0faff614e5607",
+      "store": "Pingo Doce",
+      "title": "Antevisão Folheto PINGO DOCE Bazar Promoções de 5 a 11 janeiro - Até 40% desconto em Eletrodomésticos e Material Escolar",
+      "source_url": "https://blog200porcento.com/antevisao-folheto-pingo-doce-bazar-promocoes-de-5-a-11-janeiro-ate-40-desconto-em-eletrodomesticos-e-material-escolar-319489",
+      "valid_from": "2027-01-05",
+      "valid_until": "2027-01-11",
       "region": "Não especificado",
       "offers": [
         {
-          "product": "Nas ferramentas, destaca-se o conjunto de brocas e pontas Ferrex de 204 peças por",
-          "price": 19.99,
+          "product": "Banco Ottoman Quadrado Smukee várias cores",
+          "price": 9.89,
           "currency": "EUR",
           "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-pingo-doce-bazar-promocoes-de-5-a-11-janeiro-ate-40-desconto-em-eletrodomesticos-e-material-escolar-319489",
           "verified_by_retailer": false
         },
         {
-          "product": "Almofada decorativa Home Creation",
-          "price": 6.99,
+          "product": "Banco Ottoman Retangular Smukee 76x 38x38cm",
+          "price": 16.99,
           "currency": "EUR",
           "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-pingo-doce-bazar-promocoes-de-5-a-11-janeiro-ate-40-desconto-em-eletrodomesticos-e-material-escolar-319489",
           "verified_by_retailer": false
         },
         {
-          "product": "Manta poncho Home Creation",
-          "price": 9.99,
+          "product": "Fritadeira sem óleo Jocca 8 L",
+          "price": 69.99,
           "currency": "EUR",
           "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
-          "verified_by_retailer": false
-        },
-        {
-          "product": "Conjunto de brocas e pontas Ferrex - 204 peças",
-          "price": 19.99,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
-          "verified_by_retailer": false
-        },
-        {
-          "product": "Aquecedor cerâmico design Ambiano",
-          "price": 14.99,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
-          "verified_by_retailer": false
-        },
-        {
-          "product": "Sortido de lâmpadas LED Casalux: desde",
-          "price": 1.99,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
-          "verified_by_retailer": false
-        },
-        {
-          "product": "Conjunto de 3 lâmpadas de filamento LED Casalux",
-          "price": 2.99,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
-          "verified_by_retailer": false
-        },
-        {
-          "product": "Tubos LED Casalux",
-          "price": 3.99,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-pingo-doce-bazar-promocoes-de-5-a-11-janeiro-ate-40-desconto-em-eletrodomesticos-e-material-escolar-319489",
           "verified_by_retailer": false
         }
       ],
@@ -186,89 +146,52 @@
       "verification": "Fonte independente; confirmar na loja"
     },
     {
-      "id": "62002fdbdd7886",
+      "id": "2514a9b3379cc8",
       "store": "Lidl",
-      "title": "Antevisão Folheto LIDL Saldos -50% em artigos selecionados de 4 a 24 janeiro",
-      "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-saldos-50-em-artigos-selecionados-de-4-a-24-janeiro-319473",
+      "title": "Antevisão Folheto Desporto LIDL 4 a 10 janeiro - Ténis Crivit, Reebok e Pesos em Destaque",
+      "source_url": "https://blog200porcento.com/antevisao-folheto-desporto-lidl-4-a-10-janeiro-tenis-crivit-reebok-e-pesos-em-destaque-319485",
       "valid_from": "2027-01-04",
-      "valid_until": "2027-01-24",
+      "valid_until": "2027-01-10",
       "region": "Não especificado",
       "offers": [
         {
-          "product": "Calças Chino Esmara Men para Homem",
-          "price": 5.98,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-saldos-50-em-artigos-selecionados-de-4-a-24-janeiro-319473",
-          "verified_by_retailer": false
-        },
-        {
-          "product": "Ferro de Engomar com Caldeira Tefal",
-          "price": 49.99,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-saldos-50-em-artigos-selecionados-de-4-a-24-janeiro-319473",
-          "verified_by_retailer": false
-        },
-        {
-          "product": "Meias Desportivas Crivit (2 pares)",
-          "price": 2.48,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-saldos-50-em-artigos-selecionados-de-4-a-24-janeiro-319473",
-          "verified_by_retailer": false
-        }
-      ],
-      "source": "Blog 200%",
-      "verification": "Fonte independente; confirmar na loja"
-    },
-    {
-      "id": "bdff77e7019908",
-      "store": "Lidl",
-      "title": "Antevisão Folheto LIDL Bazar Desporto, Criança e Ferramentas Parkside de 4 a 14 janeiro",
-      "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-desporto-crianca-e-ferramentas-parkside-de-4-a-14-janeiro-319475",
-      "valid_from": "2027-01-04",
-      "valid_until": "2027-01-14",
-      "region": "Não especificado",
-      "offers": [
-        {
-          "product": "Camisola Desportiva Térmica Senhora Crivit",
-          "price": 8.99,
-          "currency": "EUR",
-          "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-desporto-crianca-e-ferramentas-parkside-de-4-a-14-janeiro-319475",
-          "verified_by_retailer": false
-        },
-        {
-          "product": "Ténis Corrida Impermeável Homem Crivit",
+          "product": "Ténis de Corrida Impermeável CRIVIT Senhora",
           "price": 16.99,
           "currency": "EUR",
           "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-desporto-crianca-e-ferramentas-parkside-de-4-a-14-janeiro-319475",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-desporto-lidl-4-a-10-janeiro-tenis-crivit-reebok-e-pesos-em-destaque-319485",
           "verified_by_retailer": false
         },
         {
-          "product": "Puzzle Harry Potter Schmidt Spiele, 1000 peças",
-          "price": 8.99,
+          "product": "Casaco de Ski Crivit Homem/Senhora",
+          "price": 29.99,
           "currency": "EUR",
           "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-desporto-crianca-e-ferramentas-parkside-de-4-a-14-janeiro-319475",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-desporto-lidl-4-a-10-janeiro-tenis-crivit-reebok-e-pesos-em-destaque-319485",
           "verified_by_retailer": false
         },
         {
-          "product": "Crivit Meias Desportivas (2 pares)",
-          "price": 2.48,
+          "product": "Conjunto de Pesos 20 kg",
+          "price": 29.99,
           "currency": "EUR",
           "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-desporto-crianca-e-ferramentas-parkside-de-4-a-14-janeiro-319475",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-desporto-lidl-4-a-10-janeiro-tenis-crivit-reebok-e-pesos-em-destaque-319485",
           "verified_by_retailer": false
         },
         {
-          "product": "Pijama Criança Esmara Kids Tam.122-152 cm",
-          "price": 6.29,
+          "product": "Boxers Reebok Homem (2 Unid.)",
+          "price": 9.99,
           "currency": "EUR",
           "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-desporto-crianca-e-ferramentas-parkside-de-4-a-14-janeiro-319475",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-desporto-lidl-4-a-10-janeiro-tenis-crivit-reebok-e-pesos-em-destaque-319485",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Meias Ankle/Crew Reebok (3 Pares)",
+          "price": 5.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-desporto-lidl-4-a-10-janeiro-tenis-crivit-reebok-e-pesos-em-destaque-319485",
           "verified_by_retailer": false
         }
       ],
@@ -276,52 +199,52 @@
       "verification": "Fonte independente; confirmar na loja"
     },
     {
-      "id": "e833cc3c4edf62",
+      "id": "aa516165d3152c",
       "store": "Lidl",
-      "title": "Antevisão Folheto LIDL IVA 0% em produtos selecionados de 4 a 17 janeiro",
-      "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-iva-0-em-produtos-selecionados-de-4-a-17-janeiro-319470",
+      "title": "Antevisão Folheto LIDL Promoções de 4 a 10 janeiro - Edição Digital",
+      "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-promocoes-de-4-a-10-janeiro-edicao-digital-319468",
       "valid_from": "2027-01-04",
-      "valid_until": "2027-01-17",
+      "valid_until": "2027-01-10",
       "region": "Não especificado",
       "offers": [
         {
-          "product": "Laranja Citrinos do Algarve IGP kg",
-          "price": 1.55,
+          "product": "Cenoura Nacional Embalagem 1 kg",
+          "price": 1.02,
           "currency": "EUR",
           "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-iva-0-em-produtos-selecionados-de-4-a-17-janeiro-319470",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-promocoes-de-4-a-10-janeiro-edicao-digital-319468",
           "verified_by_retailer": false
         },
         {
-          "product": "Costeleta Lombo de Porco Embalagem Familiar 1 kg",
-          "price": 4.69,
+          "product": "Lombinhos de Frango vendido ao kg",
+          "price": 5.81,
           "currency": "EUR",
           "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-iva-0-em-produtos-selecionados-de-4-a-17-janeiro-319470",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-promocoes-de-4-a-10-janeiro-edicao-digital-319468",
           "verified_by_retailer": false
         },
         {
-          "product": "Lombos de Salmão sem Pele 250 g",
-          "price": 5.06,
+          "product": "Arroz Agulha Campo Largo Embalagem 1 kg",
+          "price": 1.08,
           "currency": "EUR",
           "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-iva-0-em-produtos-selecionados-de-4-a-17-janeiro-319470",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-promocoes-de-4-a-10-janeiro-edicao-digital-319468",
           "verified_by_retailer": false
         },
         {
-          "product": "Campo Largo Arroz Basmati Emb. 1 kg",
-          "price": 1.77,
+          "product": "Molho de Rosas",
+          "price": 3.49,
           "currency": "EUR",
           "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-iva-0-em-produtos-selecionados-de-4-a-17-janeiro-319470",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-promocoes-de-4-a-10-janeiro-edicao-digital-319468",
           "verified_by_retailer": false
         },
         {
-          "product": "Wafers Recheadas Creme Avelã Leite Sondey Emb. 250 g:",
-          "price": 1.99,
+          "product": "Bref WC Poder Ativo Bloco Sanitário Triplo Aqua Embalagem 3 unid.",
+          "price": 4.39,
           "currency": "EUR",
           "price_type": "reported_highlight",
-          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-iva-0-em-produtos-selecionados-de-4-a-17-janeiro-319470",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-promocoes-de-4-a-10-janeiro-edicao-digital-319468",
           "verified_by_retailer": false
         }
       ],
@@ -481,6 +404,279 @@
           "currency": "EUR",
           "price_type": "reported_highlight",
           "source_url": "https://blog200porcento.com/antevisao-campanha-continente-maratona-da-poupanca-1-a-4-janeiro-2027-frescos-massas-e-azeite-319464",
+          "verified_by_retailer": false
+        }
+      ],
+      "source": "Blog 200%",
+      "verification": "Fonte independente; confirmar na loja"
+    },
+    {
+      "id": "ba2c4cbf459586",
+      "store": "Continente",
+      "title": "CONTINENTE Caça Produtos: Sombras MYLABEL, Velas Ambientadoras e Congelados de 29 dezembro a 18 janeiro",
+      "source_url": "https://blog200porcento.com/continente-caca-produtos-sombras-mylabel-velas-ambientadoras-e-congelados-de-29-dezembro-a-18-janeiro-319454",
+      "valid_from": "2027-12-29",
+      "valid_until": "2028-01-18",
+      "region": "Não especificado",
+      "offers": [
+        {
+          "product": "Spray tira-gorduras Power+ 4 em 1 Continente - 500 ml",
+          "price": 2.19,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/continente-caca-produtos-sombras-mylabel-velas-ambientadoras-e-congelados-de-29-dezembro-a-18-janeiro-319454",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Rolinhos de salsicha e queijo Continente - 4 unidades",
+          "price": 3.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/continente-caca-produtos-sombras-mylabel-velas-ambientadoras-e-congelados-de-29-dezembro-a-18-janeiro-319454",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Tenders de frango Continente - 500 g",
+          "price": 4.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/continente-caca-produtos-sombras-mylabel-velas-ambientadoras-e-congelados-de-29-dezembro-a-18-janeiro-319454",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Ambientador vela Colónia Continente - 300 g",
+          "price": 5.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/continente-caca-produtos-sombras-mylabel-velas-ambientadoras-e-congelados-de-29-dezembro-a-18-janeiro-319454",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Ambientador vela Coco Continente - 300 g",
+          "price": 5.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/continente-caca-produtos-sombras-mylabel-velas-ambientadoras-e-congelados-de-29-dezembro-a-18-janeiro-319454",
+          "verified_by_retailer": false
+        }
+      ],
+      "source": "Blog 200%",
+      "verification": "Fonte independente; confirmar na loja"
+    },
+    {
+      "id": "687002f752d4ed",
+      "store": "ALDI",
+      "title": "Antevisão Folheto ALDI Bazar - 6 a 10 janeiro: Home Creation, Ferrex, Ambiano e Casalux",
+      "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
+      "valid_from": "2027-01-06",
+      "valid_until": "2027-01-10",
+      "region": "Não especificado",
+      "offers": [
+        {
+          "product": "Nas ferramentas, destaca-se o conjunto de brocas e pontas Ferrex de 204 peças por",
+          "price": 19.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Almofada decorativa Home Creation",
+          "price": 6.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Manta poncho Home Creation",
+          "price": 9.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Conjunto de brocas e pontas Ferrex - 204 peças",
+          "price": 19.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Aquecedor cerâmico design Ambiano",
+          "price": 14.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Sortido de lâmpadas LED Casalux: desde",
+          "price": 1.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Conjunto de 3 lâmpadas de filamento LED Casalux",
+          "price": 2.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Tubos LED Casalux",
+          "price": 3.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-aldi-bazar-6-a-10-janeiro-home-creation-ferrex-ambiano-e-casalux-319442",
+          "verified_by_retailer": false
+        }
+      ],
+      "source": "Blog 200%",
+      "verification": "Fonte independente; confirmar na loja"
+    },
+    {
+      "id": "62002fdbdd7886",
+      "store": "Lidl",
+      "title": "Antevisão Folheto LIDL Saldos -50% em artigos selecionados de 4 a 24 janeiro",
+      "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-saldos-50-em-artigos-selecionados-de-4-a-24-janeiro-319473",
+      "valid_from": "2027-01-04",
+      "valid_until": "2027-01-24",
+      "region": "Não especificado",
+      "offers": [
+        {
+          "product": "Calças Chino Esmara Men para Homem",
+          "price": 5.98,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-saldos-50-em-artigos-selecionados-de-4-a-24-janeiro-319473",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Ferro de Engomar com Caldeira Tefal",
+          "price": 49.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-saldos-50-em-artigos-selecionados-de-4-a-24-janeiro-319473",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Meias Desportivas Crivit (2 pares)",
+          "price": 2.48,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-saldos-50-em-artigos-selecionados-de-4-a-24-janeiro-319473",
+          "verified_by_retailer": false
+        }
+      ],
+      "source": "Blog 200%",
+      "verification": "Fonte independente; confirmar na loja"
+    },
+    {
+      "id": "bdff77e7019908",
+      "store": "Lidl",
+      "title": "Antevisão Folheto LIDL Bazar Desporto, Criança e Ferramentas Parkside de 4 a 14 janeiro",
+      "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-desporto-crianca-e-ferramentas-parkside-de-4-a-14-janeiro-319475",
+      "valid_from": "2027-01-04",
+      "valid_until": "2027-01-14",
+      "region": "Não especificado",
+      "offers": [
+        {
+          "product": "Camisola Desportiva Térmica Senhora Crivit",
+          "price": 8.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-desporto-crianca-e-ferramentas-parkside-de-4-a-14-janeiro-319475",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Ténis Corrida Impermeável Homem Crivit",
+          "price": 16.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-desporto-crianca-e-ferramentas-parkside-de-4-a-14-janeiro-319475",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Puzzle Harry Potter Schmidt Spiele, 1000 peças",
+          "price": 8.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-desporto-crianca-e-ferramentas-parkside-de-4-a-14-janeiro-319475",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Crivit Meias Desportivas (2 pares)",
+          "price": 2.48,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-desporto-crianca-e-ferramentas-parkside-de-4-a-14-janeiro-319475",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Pijama Criança Esmara Kids Tam.122-152 cm",
+          "price": 6.29,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-bazar-desporto-crianca-e-ferramentas-parkside-de-4-a-14-janeiro-319475",
+          "verified_by_retailer": false
+        }
+      ],
+      "source": "Blog 200%",
+      "verification": "Fonte independente; confirmar na loja"
+    },
+    {
+      "id": "e833cc3c4edf62",
+      "store": "Lidl",
+      "title": "Antevisão Folheto LIDL IVA 0% em produtos selecionados de 4 a 17 janeiro",
+      "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-iva-0-em-produtos-selecionados-de-4-a-17-janeiro-319470",
+      "valid_from": "2027-01-04",
+      "valid_until": "2027-01-17",
+      "region": "Não especificado",
+      "offers": [
+        {
+          "product": "Laranja Citrinos do Algarve IGP kg",
+          "price": 1.55,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-iva-0-em-produtos-selecionados-de-4-a-17-janeiro-319470",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Costeleta Lombo de Porco Embalagem Familiar 1 kg",
+          "price": 4.69,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-iva-0-em-produtos-selecionados-de-4-a-17-janeiro-319470",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Lombos de Salmão sem Pele 250 g",
+          "price": 5.06,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-iva-0-em-produtos-selecionados-de-4-a-17-janeiro-319470",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Campo Largo Arroz Basmati Emb. 1 kg",
+          "price": 1.77,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-iva-0-em-produtos-selecionados-de-4-a-17-janeiro-319470",
+          "verified_by_retailer": false
+        },
+        {
+          "product": "Wafers Recheadas Creme Avelã Leite Sondey Emb. 250 g:",
+          "price": 1.99,
+          "currency": "EUR",
+          "price_type": "reported_highlight",
+          "source_url": "https://blog200porcento.com/antevisao-folheto-lidl-iva-0-em-produtos-selecionados-de-4-a-17-janeiro-319470",
           "verified_by_retailer": false
         }
       ],
@@ -968,6 +1164,6 @@
       "verification": "Fonte independente; confirmar na loja"
     }
   ],
-  "checked_posts": 16,
+  "checked_posts": 13,
   "errors": []
 }
